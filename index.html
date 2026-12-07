@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Siap Juara | LP Maarif NU Jawa Tengah</title>
+<meta name="description" content="Platform pembinaan olimpiade sains dan riset madrasah LP Maarif NU Jawa Tengah: video materi, latihan mandiri dengan bantuan bertingkat, Zoom klinik, dan pemantauan guru pembina.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<style>
+:root{
+  --hijau:#0E5A3A; --hijau-2:#0A4630; --daun:#1E9E5E; --daun-muda:#CFEBDC; --mint:#EAF4EE;
+  --emas:#E0A526; --emas-muda:#FBEFCF; --kertas:#F6F8F3; --putih:#FFFFFF;
+  --tinta:#13241B; --tinta-2:#4A5A51; --garis:#DCE5DF; --langit:#2E6DB4; --merah:#B83A26; --merah-muda:#F7DED8;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --r-s:6px; --r-m:12px; --r-l:20px;
+  --bayang:0 1px 2px rgba(19,36,27,.06),0 6px 20px rgba(19,36,27,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--body);font-size:16px;line-height:1.6;color:var(--tinta);background:var(--kertas);-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.1;margin:0;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--hijau)}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--emas);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.muted{color:var(--tinta-2)}
+.small{font-size:.875rem}
+.hidden{display:none!important}
+
+/* ---------- Tombol & form ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:11px 20px;font-weight:700;cursor:pointer;text-decoration:none;transition:background .15s,transform .1s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-emas{background:var(--emas);color:var(--tinta)}
+.btn-emas:hover{background:#ECB53A}
+.btn-hijau{background:var(--hijau);color:#fff}
+.btn-hijau:hover{background:var(--hijau-2)}
+.btn-garis{background:transparent;border:1.5px solid currentColor}
+.btn-garis:hover{background:rgba(255,255,255,.08)}
+.btn-tipis{background:var(--mint);color:var(--hijau)}
+.btn-tipis:hover{background:var(--daun-muda)}
+.btn-merah{background:var(--merah-muda);color:var(--merah)}
+.btn-kecil{padding:6px 12px;font-size:.85rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+label{display:block;font-weight:600;font-size:.9rem;margin:0 0 6px}
+.field{margin-bottom:16px}
+.input{width:100%;padding:11px 14px;border:1.5px solid var(--garis);border-radius:var(--r-s);background:#fff;transition:border-color .15s}
+.input:focus{border-color:var(--daun);outline:none;box-shadow:0 0 0 3px rgba(30,158,94,.15)}
+.hint{font-size:.82rem;color:var(--tinta-2);margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+
+/* ---------- Header ---------- */
+.top{position:sticky;top:0;z-index:30;background:rgba(14,90,58,.97);backdrop-filter:blur(6px);color:#fff}
+.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-family:var(--display);font-weight:800;font-size:1.25rem}
+.brand small{font-family:var(--body);font-weight:500;font-size:.72rem;opacity:.8;display:block;line-height:1.1;letter-spacing:0}
+.nav{display:flex;gap:4px;margin-left:auto;align-items:center}
+.nav a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:999px;font-weight:600;font-size:.92rem;opacity:.88}
+.nav a:hover{opacity:1;background:rgba(255,255,255,.1)}
+.menu-btn{display:none;margin-left:auto;background:none;border:0;color:#fff;padding:8px;cursor:pointer}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--hijau);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.2'%3E%3Cpath d='M32 6l7.5 18.5L58 32l-18.5 7.5L32 58l-7.5-18.5L6 32l18.5-7.5z'/%3E%3Crect x='19' y='19' width='26' height='26' transform='rotate(45 32 32)'/%3E%3Crect x='19' y='19' width='26' height='26'/%3E%3C/g%3E%3C/svg%3E")}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;padding-top:72px;padding-bottom:0}
+.hero h1{font-size:clamp(2.6rem,5.6vw,4.6rem);font-weight:800;letter-spacing:-.025em;line-height:1}
+.hero .lead{font-size:1.15rem;max-width:34em;margin:22px 0 30px;color:#DDEDE4}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:72px}
+.countdown{display:inline-flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;border-radius:14px!important;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:8px 16px;margin-bottom:26px;font-size:.92rem}
+.countdown b{font-family:var(--display);font-size:1.35rem;color:var(--emas)}
+.podium-box{align-self:end}
+.podium{display:grid;grid-template-columns:1fr 1.1fr 1fr;align-items:end;gap:8px}
+.step{border-radius:var(--r-m) var(--r-m) 0 0;padding:16px 10px 18px;text-align:center;color:var(--tinta);position:relative}
+.step .n{font-family:var(--display);font-weight:800;font-size:clamp(2rem,4vw,3.1rem);line-height:1;display:block}
+.step .l{font-weight:700;font-size:.92rem;display:block;margin-top:6px}
+.step .d{font-size:.78rem;display:block;margin-top:2px;opacity:.75}
+.step.s1{background:var(--emas);height:300px}
+.step.s2{background:#BFE3CF;height:228px}
+.step.s3{background:#E3F1E9;height:176px}
+.step .medali{position:absolute;top:-46px;left:50%;transform:translateX(-50%)}
+.podium-cap{font-size:.85rem;color:#CFE3D8;margin:14px 0 18px;text-align:center}
+
+/* ---------- Strip angka ---------- */
+.angka{background:#fff;border-bottom:1px solid var(--garis)}
+.angka .wrap{display:grid;grid-template-columns:repeat(6,1fr)}
+.angka div{padding:26px 16px;border-left:1px solid var(--garis)}
+.angka div:first-child{border-left:0;padding-left:0}
+.angka b{font-family:var(--display);font-size:2rem;font-weight:800;display:block;line-height:1.1;color:var(--hijau)}
+.angka span{font-size:.88rem;color:var(--tinta-2)}
+
+/* ---------- Seksi ---------- */
+.sec{padding:80px 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800}
+.sec-head p{max-width:36em;color:var(--tinta-2);margin-top:10px}
+.panel{background:#fff;border:1px solid var(--garis);border-radius:var(--r-l);padding:24px}
+.panel h3{font-size:1.15rem;font-weight:700;margin-bottom:4px}
+.panel .sub{font-size:.86rem;color:var(--tinta-2);margin-bottom:16px}
+.chart-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.c-12{grid-column:span 12}.c-8{grid-column:span 8}.c-7{grid-column:span 7}.c-6{grid-column:span 6}.c-5{grid-column:span 5}.c-4{grid-column:span 4}
+.chart{position:relative;height:280px}
+.chart.tall{height:340px}.chart.short{height:220px}
+.pulse-head{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:12px}
+.pulse-head div b{font-family:var(--display);font-size:1.7rem;display:block;line-height:1.1}
+.pulse-head div span{font-size:.82rem;color:var(--tinta-2)}
+.rank{list-style:none;margin:0;padding:0;counter-reset:r}
+.rank li{display:grid;grid-template-columns:34px 1fr auto;gap:10px;align-items:center;padding:12px 0;border-top:1px solid var(--garis)}
+.rank li:first-child{border-top:0}
+.rank li::before{counter-increment:r;content:counter(r);font-family:var(--display);font-weight:800;font-size:1.3rem;color:var(--hijau);text-align:center}
+.rank li:first-child::before{color:var(--emas)}
+.rank .nm{font-weight:700;line-height:1.3}
+.rank .mt{font-size:.8rem;color:var(--tinta-2)}
+.rank .sk{font-family:var(--display);font-weight:800;font-size:1.2rem}
+
+/* siklus belajar */
+.siklus{display:grid;grid-template-columns:repeat(6,1fr);gap:0;counter-reset:s;border-top:2px solid var(--hijau)}
+.siklus li{list-style:none;padding:22px 18px 0 0;position:relative}
+.siklus li::before{counter-increment:s;content:counter(s);position:absolute;top:-15px;left:0;width:28px;height:28px;border-radius:50%;background:var(--hijau);color:#fff;font-weight:700;font-size:.85rem;display:grid;place-items:center}
+.siklus li.zoom::before{background:var(--emas);color:var(--tinta)}
+.siklus h4{font-size:1.05rem;margin:10px 0 6px}
+.siklus p{font-size:.9rem;color:var(--tinta-2)}
+.lapis-tabel{width:100%;min-width:620px;border-collapse:collapse;margin-top:36px;font-size:.93rem}
+.lapis-tabel th,.lapis-tabel td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--garis)}
+.lapis-tabel th{font-size:.82rem;color:var(--tinta-2);font-weight:600}
+.lapis-tabel td b{font-family:var(--display);font-size:1.1rem}
+
+/* jadwal */
+.jadwal{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.jd{padding:18px;border-radius:var(--r-m);background:#fff;border:1px solid var(--garis)}
+.jd.next{background:var(--hijau);color:#fff;border-color:var(--hijau)}
+.jd .tgl{font-family:var(--display);font-weight:800;font-size:1.5rem;line-height:1.1}
+.jd .nm{font-weight:700;margin-top:6px;line-height:1.3}
+.jd .ct{font-size:.78rem;opacity:.7;margin-top:6px}
+.jd.lewat{opacity:.55}
+
+/* daftar */
+.gabung{background:var(--tinta);color:#fff}
+.gabung .alur{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:36px 0}
+.gabung .alur div{border-top:2px solid var(--emas);padding-top:16px}
+.gabung .alur b{font-family:var(--display);font-size:1.15rem;display:block;margin-bottom:6px}
+.gabung .alur p{color:#C9D3CD;font-size:.92rem}
+
+footer{padding:36px 0;font-size:.86rem;color:var(--tinta-2);border-top:1px solid var(--garis)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* ---------- Halaman form ---------- */
+.page{padding:56px 0 80px}
+.form-card{max-width:560px;margin:0 auto;background:#fff;border:1px solid var(--garis);border-radius:var(--r-l);padding:32px}
+.form-card.lebar{max-width:760px}
+.form-card h1{font-size:2rem;font-weight:800;margin-bottom:8px}
+.form-card .intro{color:var(--tinta-2);margin-bottom:24px}
+.alert{padding:14px 16px;border-radius:var(--r-m);font-size:.93rem;margin-bottom:16px}
+.alert.err{background:var(--merah-muda);color:var(--merah)}
+.alert.ok{background:var(--mint);color:var(--hijau)}
+.alert.info{background:var(--emas-muda);color:#6A4A05}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:.95rem;margin:12px 0}
+.kv dt{color:var(--tinta-2)}
+.kv dd{margin:0;font-weight:600}
+.token-besar{font-family:var(--display);font-size:1.8rem;font-weight:800;letter-spacing:.04em;background:var(--emas-muda);border:1.5px dashed var(--emas);border-radius:var(--r-m);padding:14px;text-align:center;margin:10px 0}
+.form-links{display:flex;gap:16px;flex-wrap:wrap;margin-top:18px;font-size:.9rem}
+
+/* ---------- App (dashboard) ---------- */
+.app-head{background:var(--hijau);color:#fff;padding:32px 0 76px}
+.app-head h1{font-size:clamp(1.8rem,3.4vw,2.5rem);font-weight:800}
+.app-head p{color:#D2E6DA;margin-top:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border-radius:999px;padding:3px 11px;font-size:.78rem;font-weight:700;background:var(--mint);color:var(--hijau)}
+.chip.emas{background:var(--emas);color:var(--tinta)}
+.chip.merah{background:var(--merah-muda);color:var(--merah)}
+.chip.abu{background:#ECEFED;color:var(--tinta-2)}
+.chip.biru{background:#DDE8F5;color:var(--langit)}
+.app-body{margin-top:-52px;padding-bottom:80px}
+.kpi{display:grid;grid-template-columns:repeat(5,1fr);background:#fff;border:1px solid var(--garis);border-radius:var(--r-l);box-shadow:var(--bayang);margin-bottom:20px}
+.kpi.k4{grid-template-columns:repeat(4,1fr)}.kpi.k6{grid-template-columns:repeat(6,1fr)}
+.kpi div{padding:18px 20px;border-left:1px solid var(--garis)}
+.kpi div:first-child{border-left:0}
+.kpi b{font-family:var(--display);font-size:1.7rem;font-weight:800;display:block;line-height:1.15}
+.kpi > div > span{font-size:.82rem;color:var(--tinta-2)}
+.tabs{display:flex;gap:6px;margin:0 0 18px;flex-wrap:wrap}
+.tab{border:0;background:transparent;padding:9px 16px;border-radius:999px;font-weight:700;cursor:pointer;color:var(--tinta-2)}
+.tab[aria-selected=true]{background:var(--tinta);color:#fff}
+.stack{display:grid;gap:16px;align-content:start}
+.two{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+.topik-list{list-style:none;margin:0;padding:0;counter-reset:t}
+.topik-list li{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:center;padding:14px 4px;border-top:1px solid var(--garis);cursor:pointer;border-radius:8px}
+.topik-list li:first-child{border-top:0}
+.topik-list li:hover{background:var(--kertas)}
+.topik-list li::before{counter-increment:t;content:counter(t);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-family:var(--display);background:var(--mint);color:var(--hijau)}
+.topik-list li.st2::before,.topik-list li.st3::before{background:var(--hijau);color:#fff}
+.topik-list li.st3::before{background:var(--emas);color:var(--tinta)}
+.bar{height:6px;background:#ECEFED;border-radius:999px;overflow:hidden;margin-top:6px}
+.bar i{display:block;height:100%;background:var(--daun);border-radius:999px}
+.bar.emas i{background:var(--emas)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:12px 0;border-top:1px solid var(--garis)}
+.list li:first-child{border-top:0}
+.tbl-wrap{overflow-x:auto}
+table.tbl{width:100%;border-collapse:collapse;font-size:.9rem}
+.tbl th{text-align:left;font-size:.78rem;font-weight:600;color:var(--tinta-2);padding:10px 10px;border-bottom:1.5px solid var(--garis);white-space:nowrap}
+.tbl td{padding:11px 10px;border-bottom:1px solid var(--garis);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td.nama{min-width:180px}
+.tbl td.nowrap{white-space:nowrap}
+.tbl .num{text-align:right;font-variant-numeric:tabular-nums}
+.heat{display:grid;gap:3px;font-size:.78rem;overflow-x:auto}
+.heat .row{display:grid;gap:3px;align-items:center}
+.heat .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:8px}
+.heat .cell{height:26px;border-radius:4px}
+.heat .hd{writing-mode:vertical-rl;transform:rotate(180deg);height:120px;font-size:.74rem;color:var(--tinta-2);line-height:1.2;justify-self:center}
+.h0{background:#ECEFED}.h1{background:#BFE3CF}.h2{background:var(--daun)}.h3{background:var(--emas)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.8rem;color:var(--tinta-2);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* latihan */
+.latihan{display:grid;grid-template-columns:1fr 330px;gap:20px;align-items:start}
+.soal-nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.soal-nav button{width:38px;height:38px;border-radius:8px;border:1.5px solid var(--garis);background:#fff;font-weight:700;cursor:pointer}
+.soal-nav button.aktif{border-color:var(--tinta);background:var(--tinta);color:#fff}
+.soal-nav button.benar{background:var(--daun-muda);border-color:var(--daun)}
+.soal-nav button.coba{background:var(--emas-muda);border-color:var(--emas)}
+.soal-teks{font-size:1.12rem;line-height:1.65;margin:14px 0 20px}
+.opsi{display:grid;gap:10px}
+.opsi label{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1.5px solid var(--garis);border-radius:var(--r-m);cursor:pointer;font-weight:500;margin:0;transition:border-color .15s,background .15s}
+.opsi label:hover{border-color:var(--daun)}
+.opsi input{position:absolute;opacity:0}
+.opsi .hrf{flex:none;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--mint);font-weight:800;color:var(--hijau)}
+.opsi input:checked + .hrf{background:var(--hijau);color:#fff}
+.opsi label:has(input:checked){border-color:var(--hijau);background:var(--mint)}
+.opsi label:has(input:focus-visible){outline:3px solid var(--emas);outline-offset:2px}
+.opsi label.betul{border-color:var(--daun);background:var(--daun-muda)}
+.opsi label.keliru{border-color:var(--merah);background:var(--merah-muda)}
+.tangga{display:grid;gap:10px}
+.anak-tangga{border:1.5px solid var(--garis);border-radius:var(--r-m);padding:14px;background:#fff}
+.anak-tangga.buka{border-color:var(--emas);background:#FFFCF3}
+.anak-tangga .judul{display:flex;justify-content:space-between;align-items:center;gap:4px 8px;font-weight:700;flex-wrap:wrap}
+.anak-tangga .syarat{flex-basis:100%;font-weight:500;font-size:.82rem;color:var(--tinta-2)}
+.anak-tangga .isi{margin-top:10px;font-size:.95rem;line-height:1.6}
+.skor-maks{font-family:var(--display);font-weight:800;font-size:2.2rem;color:var(--hijau);line-height:1}
+.hasil{margin-top:18px;padding:16px;border-radius:var(--r-m)}
+.hasil.ok{background:var(--daun-muda)}
+.hasil.salah{background:var(--merah-muda)}
+.refleksi{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.video{aspect-ratio:16/9;width:100%;border:0;border-radius:var(--r-m);background:#000}
+.video-kosong{aspect-ratio:16/9;border-radius:var(--r-m);background:var(--mint);display:grid;place-items:center;color:var(--tinta-2);font-size:.92rem;text-align:center;padding:20px}
+
+.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--tinta);color:#fff;padding:12px 20px;border-radius:999px;z-index:99;font-weight:600;box-shadow:var(--bayang);max-width:90vw}
+.toast.err{background:var(--merah)}
+.modal{position:fixed;inset:0;background:rgba(19,36,27,.45);display:grid;place-items:center;z-index:60;padding:20px}
+.modal .box{background:#fff;border-radius:var(--r-l);padding:28px;max-width:480px;width:100%;max-height:90vh;overflow:auto}
+.modal h3{font-size:1.4rem;margin-bottom:14px}
+.loading{padding:80px 0;text-align:center;color:var(--tinta-2)}
+.spin{width:34px;height:34px;border:3px solid var(--garis);border-top-color:var(--hijau);border-radius:50%;margin:0 auto 14px;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+.kosong{padding:28px;text-align:center;color:var(--tinta-2);font-size:.93rem}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media (max-width:980px){
+  .hero .wrap{grid-template-columns:1fr;gap:12px;padding-top:48px}
+  .hero .cta{margin-bottom:36px}
+  .angka .wrap{grid-template-columns:repeat(3,1fr)}
+  .angka div:nth-child(4){border-left:0;padding-left:0}
+  .angka div:nth-child(n+4){border-top:1px solid var(--garis)}
+  .c-8,.c-7,.c-6,.c-5,.c-4{grid-column:span 12}
+  .siklus{grid-template-columns:repeat(2,1fr);gap:28px 16px}
+  .jadwal{grid-template-columns:repeat(2,1fr)}
+  .gabung .alur{grid-template-columns:1fr 1fr}
+  .kpi,.kpi.k4,.kpi.k6{grid-template-columns:repeat(2,1fr)}
+  .kpi div:nth-child(odd){border-left:0}
+  .kpi div:nth-child(n+3){border-top:1px solid var(--garis)}
+  .two,.three,.latihan{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .nav{display:none;position:absolute;top:64px;left:0;right:0;background:var(--hijau);flex-direction:column;align-items:stretch;padding:8px 16px 16px}
+  .nav.open{display:flex}
+  .menu-btn{display:block}
+  .grid2{grid-template-columns:1fr}
+  .form-card{padding:22px}
+  .step.s1{height:240px}.step.s2{height:184px}.step.s3{height:140px}
+  .gabung .alur{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#/" aria-label="Siap Juara, ke beranda">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><path d="M10 2h5l2 7-4 1zM24 2h-5l-2 7 4 1z" fill="#BFE3CF"/><circle cx="17" cy="21" r="11" fill="#E0A526"/><circle cx="17" cy="21" r="7.5" fill="none" stroke="#13241B" stroke-width="1.4"/><path d="M17 16.5l1.4 2.9 3.1.4-2.3 2.2.6 3.1-2.8-1.5-2.8 1.5.6-3.1-2.3-2.2 3.1-.4z" fill="#13241B"/></svg>
+      <span>Siap Juara<small>LP Maarif NU Jawa Tengah</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="nav" id="nav"></nav>
+  </div>
+</header>
+<main id="view" tabindex="-1"></main>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+<div id="modal" class="modal hidden" role="dialog" aria-modal="true"><div class="box" id="modalBox"></div></div>
+
+<script>
+/* ===================== KONFIGURASI ===================== */
+// Ganti dengan URL Web App (akhiran /exec) hasil deploy code.gs
+const API_URL = 'PASTE_URL_WEB_APP_GAS_DI_SINI';
+const KREDIT = 'Dikembangkan oleh Dr. M. Miftakhul Falah, M.Pd., M.Si.';
+
+/* ===================== STATE & UTIL ===================== */
+const S = {
+  session: localStorage.getItem('sj_session') || '',
+  user: JSON.parse(localStorage.getItem('sj_user') || 'null'),
+  meta: null, charts: [], latihan: null
+};
+const $ = (s, el = document) => el.querySelector(s);
+const $$ = (s, el = document) => [...el.querySelectorAll(s)];
+const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtN = n => new Intl.NumberFormat('id-ID').format(Math.round(Number(n) || 0));
+const fmtRp = n => 'Rp' + fmtN(n);
+const BULAN = ['Jan', 'Feb', 'Mar', 'Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt', 'Nov', 'Des'];
+const fmtTgl = s => { if (!s) return '-'; const [y, m, d] = String(s).slice(0, 10).split('-'); return Number(d) + ' ' + BULAN[Number(m) - 1] + ' ' + y; };
+const fmtTglPendek = s => { if (!s) return '-'; const [, m, d] = String(s).slice(0, 10).split('-'); return Number(d) + ' ' + BULAN[Number(m) - 1]; };
+const hariMenuju = s => { const t = new Date(String(s).slice(0, 10) + 'T00:00:00'); const n = new Date(); n.setHours(0, 0, 0, 0); return Math.round((t - n) / 86400000); };
+const relatif = s => { if (!s) return 'belum pernah'; const t = new Date(String(s).replace(' ', 'T')); const h = Math.floor((Date.now() - t) / 86400000); return h <= 0 ? 'hari ini' : h === 1 ? 'kemarin' : h + ' hari lalu'; };
+const C = { hijau: '#0E5A3A', daun: '#1E9E5E', emas: '#E0A526', langit: '#2E6DB4', merah: '#B83A26', mint: '#BFE3CF', abu: '#C7D0CB', tinta: '#13241B' };
+const LAPIS = ['Tanpa bantuan', 'Petunjuk konsep', 'Langkah awal', 'Pembahasan'];
+
+async function api(action, data = {}) {
+  if (!API_URL || API_URL.startsWith('PASTE')) throw new Error('API_URL belum diisi. Tempel URL Web App GAS di index.html.');
+  let res;
+  try {
+    res = await fetch(API_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ action, data, session: S.session }) });
+  } catch (e) { throw new Error('Tidak bisa terhubung ke server. Periksa koneksi internet.'); }
+  const j = await res.json();
+  if (!j.ok) {
+    if (j.code === 'AUTH') { simpanSesi('', null); location.hash = '#/masuk'; }
+    throw new Error(j.error || 'Terjadi kesalahan.');
+  }
+  return j.data;
+}
+function simpanSesi(session, user) {
+  S.session = session; S.user = user;
+  if (session) { localStorage.setItem('sj_session', session); localStorage.setItem('sj_user', JSON.stringify(user)); }
+  else { localStorage.removeItem('sj_session'); localStorage.removeItem('sj_user'); }
+  renderNav();
+}
+let toastT;
+function toast(msg, err) {
+  const t = $('#toast'); t.textContent = msg; t.className = 'toast' + (err ? ' err' : ''); clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.add('hidden'), 3800);
+}
+function modal(html) { $('#modalBox').innerHTML = html; $('#modal').classList.remove('hidden'); const f = $('#modalBox input, #modalBox button'); if (f) f.focus(); }
+function tutupModal() { $('#modal').classList.add('hidden'); }
+$('#modal').addEventListener('click', e => { if (e.target.id === 'modal') tutupModal(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') tutupModal(); });
+function loading(teks) { return `<div class="loading"><div class="spin"></div>${esc(teks || 'Memuat data…')}</div>`; }
+function errBox(msg) { return `<div class="wrap page"><div class="form-card"><div class="alert err">${esc(msg)}</div><a class="btn btn-hijau" href="#/">Kembali ke beranda</a></div></div>`; }
+function bersihChart() { S.charts.forEach(c => c.destroy()); S.charts = []; }
+function chart(id, cfg) { const el = document.getElementById(id); if (!el || !window.Chart) return; S.charts.push(new Chart(el, cfg)); }
+async function salin(teks) { try { await navigator.clipboard.writeText(teks); toast('Disalin: ' + teks); } catch (e) { toast(teks); } }
+function formData(form) { return Object.fromEntries(new FormData(form).entries()); }
+async function kirimForm(form, fn) {
+  const btn = $('button[type=submit]', form); const label = btn.textContent;
+  btn.disabled = true; btn.textContent = 'Memproses…';
+  const box = $('.alert-slot', form); if (box) box.innerHTML = '';
+  try { await fn(formData(form)); }
+  catch (e) { if (box) box.innerHTML = `<div class="alert err">${esc(e.message)}</div>`; else toast(e.message, true); }
+  finally { btn.disabled = false; btn.textContent = label; }
+}
+
+if (window.Chart) {
+  Chart.defaults.font.family = "'Plus Jakarta Sans', system-ui, sans-serif";
+  Chart.defaults.font.size = 12;
+  Chart.defaults.color = '#4A5A51';
+  Chart.defaults.plugins.legend.labels.boxWidth = 12;
+  Chart.defaults.plugins.legend.labels.boxHeight = 12;
+  Chart.defaults.plugins.tooltip.backgroundColor = '#13241B';
+  Chart.defaults.plugins.tooltip.padding = 10;
+  Chart.defaults.maintainAspectRatio = false;
+}
+const gridX = { grid: { display: false }, border: { display: false } };
+const gridY = { grid: { color: '#E6ECE8' }, border: { display: false }, ticks: { precision: 0 } };
+
+/* ===================== NAVIGASI ===================== */
+function renderNav() {
+  const n = $('#nav');
+  if (S.user) {
+    n.innerHTML = `<a href="#/">Beranda</a><a href="#/app">Dasbor saya</a><a href="#" id="keluar">Keluar</a>`;
+    $('#keluar').onclick = async e => { e.preventDefault(); try { await api('logout'); } catch (x) {} simpanSesi('', null); location.hash = '#/'; };
+  } else {
+    n.innerHTML = `<a href="#/">Beranda</a><a href="#/#statistik">Statistik</a><a href="#/#cara">Cara belajar</a><a href="#/#jadwal">Jadwal</a><a href="#/status">Cek status</a><a class="btn btn-emas btn-kecil" href="#/masuk" style="opacity:1">Masuk</a>`;
+  }
+}
+$('#menuBtn').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); };
+
+const ROUTES = {
+  '': viewBeranda, 'masuk': viewMasuk, 'daftar': viewDaftar, 'status': viewStatus, 'aktivasi': viewAktivasi,
+  'gabung': viewGabung, 'app': viewApp, 'latihan': viewLatihan
+};
+async function router() {
+  const raw = location.hash.replace(/^#\/?/, '');
+  const [pathPart, anchor] = raw.split('#');
+  const [path, ...args] = pathPart.split('/');
+  $('#nav').classList.remove('open');
+  bersihChart();
+  const fn = ROUTES[path] || viewBeranda;
+  await fn(...args);
+  if (anchor) { const el = document.getElementById(anchor); if (el) el.scrollIntoView(); }
+  else window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', router);
+
+async function getMeta() { if (!S.meta) S.meta = await api('meta'); return S.meta; }
+
+/* ===================== BERANDA ===================== */
+async function viewBeranda() {
+  const v = $('#view');
+  v.innerHTML = loading('Memuat beranda…');
+  let meta, st;
+  try { [meta, st] = await Promise.all([getMeta(), api('publicStats')]); }
+  catch (e) { v.innerHTML = errBox(e.message); return; }
+  const next = (meta.jadwal || []).find(j => hariMenuju(j.tanggal) >= 0);
+  const T = st.totals;
+  const wk = st.weekly;
+  const last = wk[wk.length - 2] || wk[wk.length - 1];
+  const prev = wk[wk.length - 3] || last;
+  const naik = prev.latihan ? Math.round((last.latihan - prev.latihan) / prev.latihan * 100) : 0;
+  const lapisTotal = st.lapis.reduce((a, b) => a + b, 0) || 1;
+
+  v.innerHTML = `
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        ${next ? `<div class="countdown"><b>${fmtN(hariMenuju(next.tanggal))}</b> hari lagi menuju ${esc(next.nama)} <span class="small" style="opacity:.75">(${fmtTgl(next.tanggal)}, perkiraan)</span></div>` : ''}
+        <h1>Latihan hari ini, podium OMI nanti.</h1>
+        <p class="lead">Siap Juara membina siswa MI, MTs, dan MA Ma'arif NU Jawa Tengah menuju OMI dan OSN: video materi, latihan mandiri dengan bantuan bertingkat, dan Zoom klinik untuk soal yang paling sulit.</p>
+        <div class="cta">
+          <a class="btn btn-emas" href="#/daftar">Daftarkan madrasah</a>
+          <a class="btn btn-garis" href="#/masuk" style="color:#fff">Masuk ke dasbor</a>
+        </div>
+      </div>
+      <div class="podium-box">
+        <div class="podium" role="img" aria-label="Siswa binaan per level: ${st.level.Kompetitif} Kompetitif, ${st.level.Berkembang} Berkembang, ${st.level.Rintisan} Rintisan">
+          <div class="step s2"><span class="n">${fmtN(st.level.Berkembang)}</span><span class="l">Berkembang</span><span class="d">soal nonrutin</span></div>
+          <div class="step s1">
+            <svg class="medali" width="58" height="66" viewBox="0 0 58 66" aria-hidden="true"><path d="M17 0h10l4 16-8 3zM41 0H31l-4 16 8 3z" fill="#BFE3CF"/><circle cx="29" cy="40" r="22" fill="#F4C45A" stroke="#13241B" stroke-width="2"/><circle cx="29" cy="40" r="14.5" fill="none" stroke="#13241B" stroke-width="1.6"/><path d="M29 30.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z" fill="#13241B"/></svg>
+            <span class="n">${fmtN(st.level.Kompetitif)}</span><span class="l">Kompetitif</span><span class="d">setara provinsi</span>
+          </div>
+          <div class="step s3"><span class="n">${fmtN(st.level.Rintisan)}</span><span class="l">Rintisan</span><span class="d">konsep inti</span></div>
+        </div>
+        <p class="podium-cap">Siswa binaan per level saat ini</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="angka" aria-label="Angka program">
+    <div class="wrap">
+      <div><b>${fmtN(T.madrasah)}</b><span>Madrasah aktif</span></div>
+      <div><b>${fmtN(T.siswa)}</b><span>Siswa binaan</span></div>
+      <div><b>${fmtN(T.pc)}</b><span>PC terjangkau</span></div>
+      <div><b>${fmtN(T.topik)}</b><span>Topik materi</span></div>
+      <div><b>${fmtN(T.soal)}</b><span>Soal di bank soal</span></div>
+      <div><b>${fmtN(T.latihan)}</b><span>Jawaban dikerjakan</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="statistik">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><h2>Denyut latihan</h2><p>Data langsung dari latihan siswa di seluruh PC. Diperbarui setiap lima menit.</p></div>
+        <span class="chip">Data per ${fmtTgl(st.updated)}</span>
+      </div>
+      <div class="chart-grid">
+        <div class="panel c-8">
+          <div class="pulse-head">
+            <div><b>${fmtN(last.latihan)}</b><span>jawaban pekan lalu</span></div>
+            <div><b style="color:${naik >= 0 ? C.daun : C.merah}">${naik >= 0 ? '+' : ''}${naik}%</b><span>dibanding pekan sebelumnya</span></div>
+            <div><b>${fmtN(last.siswaAktif)}</b><span>siswa aktif pekan lalu</span></div>
+          </div>
+          <div class="chart tall"><canvas id="chWeekly" aria-label="Grafik jumlah jawaban dan siswa aktif per pekan"></canvas></div>
+        </div>
+        <div class="panel c-4">
+          <h3>Madrasah paling tekun</h3>
+          <p class="sub">Skor rata-rata latihan, minimal 30 jawaban</p>
+          <ol class="rank">${st.topMadrasah.map(m => `<li><div><div class="nm">${esc(m.nama)}</div><div class="mt">${esc(m.pc)} · ${fmtN(m.siswa)} siswa · ${fmtN(m.latihan)} jawaban</div></div><span class="sk">${m.skor}</span></li>`).join('') || '<li class="kosong">Belum ada data.</li>'}</ol>
+        </div>
+        <div class="panel c-4">
+          <h3>Siswa per jenjang</h3>
+          <p class="sub">${fmtN(T.siswa)} siswa terdaftar</p>
+          <div class="chart short"><canvas id="chJenjang" aria-label="Diagram siswa per jenjang"></canvas></div>
+        </div>
+        <div class="panel c-8">
+          <h3>Seberapa mandiri siswa menjawab</h3>
+          <p class="sub">${Math.round(st.lapis[0] / lapisTotal * 100)}% jawaban dikerjakan tanpa membuka bantuan sama sekali</p>
+          <div class="chart short"><canvas id="chLapis" aria-label="Distribusi jawaban per lapis bantuan"></canvas></div>
+        </div>
+        <div class="panel c-7">
+          <h3>Akurasi per bidang</h3>
+          <p class="sub">Persentase jawaban benar; garis putus-putus = rata-rata semua bidang</p>
+          <div class="chart tall"><canvas id="chBidang" aria-label="Akurasi per bidang"></canvas></div>
+        </div>
+        <div class="panel c-5">
+          <h3>Sebaran per PC</h3>
+          <p class="sub">10 PC dengan siswa terbanyak</p>
+          <div class="chart tall"><canvas id="chPC" aria-label="Jumlah siswa per PC"></canvas></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="cara" style="background:#fff;border-top:1px solid var(--garis);border-bottom:1px solid var(--garis)">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>Cara belajar di Siap Juara</h2><p>Satu topik per pekan. Siswa mencoba sendiri dulu; bantuan dibuka bertahap, dan Zoom klinik hanya membahas soal yang paling banyak membuat siswa macet.</p></div></div>
+      <ol class="siklus">
+        <li><h4>Tonton video</h4><p>Video pendek 5–15 menit dan ringkasan satu halaman.</p></li>
+        <li><h4>Latihan mandiri</h4><p>10–15 soal bertingkat, dari mudah sampai sulit.</p></li>
+        <li><h4>Buka bantuan</h4><p>Petunjuk konsep, langkah awal, lalu pembahasan, satu per satu.</p></li>
+        <li><h4>Tanya tutor</h4><p>Pertanyaan masuk forum dan dijawab tutor bidang.</p></li>
+        <li class="zoom"><h4>Zoom klinik</h4><p>Pekanan, membahas 5–8 soal yang paling sering macet.</p></li>
+        <li><h4>Kuis topik</h4><p>Tuntas bila skor 70% ke atas, lalu lanjut ke topik berikutnya.</p></li>
+      </ol>
+      <div class="tbl-wrap"><table class="lapis-tabel">
+        <thead><tr><th>Lapis bantuan</th><th>Isi</th><th>Kapan bisa dibuka</th><th>Skor maksimal jika benar</th></tr></thead>
+        <tbody>
+          <tr><td>Coba mandiri</td><td>Soal saja</td><td>Langsung</td><td><b>100</b></td></tr>
+          <tr><td>Petunjuk konsep</td><td>Nama konsep atau rumus kunci</td><td>Setelah 1 kali salah atau 3 menit</td><td><b>80</b></td></tr>
+          <tr><td>Langkah awal</td><td>Langkah pertama penyelesaian</td><td>Setelah petunjuk konsep</td><td><b>60</b></td></tr>
+          <tr><td>Pembahasan lengkap</td><td>Pembahasan dan kunci, lalu soal kembar</td><td>Setelah langkah awal atau 2 kali salah</td><td><b>30</b></td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section class="sec" id="jadwal">
+    <div class="wrap">
+      <div class="sec-head"><div><h2>Jadwal lomba ${esc(meta.tahun_pembinaan)}</h2><p>Tanggal diperkirakan dari pola tahun sebelumnya. Pastikan kembali dengan juknis resmi begitu terbit.</p></div></div>
+      <div class="jadwal">${(meta.jadwal || []).map(j => { const h = hariMenuju(j.tanggal); return `<div class="jd ${next && j === next ? 'next' : ''} ${h < 0 ? 'lewat' : ''}"><div class="tgl">${fmtTglPendek(j.tanggal)}</div><div class="nm">${esc(j.nama)}</div><div class="ct">${h >= 0 ? fmtN(h) + ' hari lagi' : 'Sudah lewat'}</div></div>`; }).join('')}</div>
+    </div>
+  </section>
+
+  <section class="sec gabung">
+    <div class="wrap">
+      <h2 style="font-size:clamp(1.9rem,3.4vw,2.6rem);font-weight:800">Bergabung sebagai madrasah</h2>
+      <p style="color:#C9D3CD;margin-top:10px;max-width:38em">Iuran dihitung per siswa${meta.biaya_per_siswa ? ` (${fmtRp(meta.biaya_per_siswa)} per siswa)` : ''}. Setelah pembayaran diverifikasi, madrasah menerima token untuk mengaktifkan akun guru pembina.</p>
+      <div class="alur">
+        <div><b>1. Daftar</b><p>Operator mengisi data madrasah dan jumlah siswa, lalu menerima nomor pendaftaran.</p></div>
+        <div><b>2. Bayar iuran</b><p>Transfer sesuai tagihan dan unggah bukti di menu Cek status.</p></div>
+        <div><b>3. Terima token</b><p>Admin memverifikasi dan mengirim token ke email madrasah.</p></div>
+        <div><b>4. Ajak siswa</b><p>Guru pembina mengaktifkan token, lalu membagikan kode akses ke siswa.</p></div>
+      </div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap">
+        <a class="btn btn-emas" href="#/daftar">Daftarkan madrasah</a>
+        <a class="btn btn-garis" style="color:#fff" href="#/aktivasi">Aktivasi token guru pembina</a>
+        <a class="btn btn-garis" style="color:#fff" href="#/gabung">Daftar sebagai siswa</a>
+      </div>
+    </div>
+  </section>
+  ${footer()}`;
+
+  // grafik
+  chart('chWeekly', {
+    data: {
+      labels: wk.map(w => w.label),
+      datasets: [
+        { type: 'bar', label: 'Jawaban dikerjakan', data: wk.map(w => w.latihan), backgroundColor: wk.map((w, i) => i === wk.length - 1 ? '#D7E9DF' : C.mint), borderRadius: 6, yAxisID: 'y', order: 2 },
+        { type: 'line', label: 'Siswa aktif', data: wk.map((w, i) => i === wk.length - 1 ? null : w.siswaAktif), borderColor: C.hijau, backgroundColor: C.hijau, tension: .35, pointRadius: 3, borderWidth: 2.5, yAxisID: 'y1', order: 1 }
+      ]
+    },
+    options: {
+      interaction: { mode: 'index', intersect: false },
+      plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { footer: it => 'Akurasi: ' + wk[it[0].dataIndex].akurasi + '%' } } },
+      scales: { x: gridX, y: { ...gridY, title: { display: true, text: 'Jawaban' } }, y1: { position: 'right', grid: { display: false }, border: { display: false }, ticks: { precision: 0 }, title: { display: true, text: 'Siswa aktif' } } }
+    }
+  });
+  chart('chJenjang', {
+    type: 'doughnut',
+    data: { labels: ['MI', 'MTs', 'MA'], datasets: [{ data: [st.jenjang.MI, st.jenjang.MTs, st.jenjang.MA], backgroundColor: [C.emas, C.daun, C.hijau], borderColor: '#fff', borderWidth: 3 }] },
+    options: { cutout: '62%', plugins: { legend: { position: 'right' } } }
+  });
+  chart('chLapis', {
+    type: 'bar',
+    data: { labels: [''], datasets: st.lapis.map((n, i) => ({ label: LAPIS[i], data: [Math.round(n / lapisTotal * 1000) / 10], backgroundColor: [C.hijau, C.daun, C.mint, C.emas][i], borderColor: '#fff', borderWidth: { right: 2 } })) },
+    options: {
+      indexAxis: 'y', plugins: { legend: { position: 'bottom' }, tooltip: { callbacks: { label: c => c.dataset.label + ': ' + c.raw + '% (' + fmtN(st.lapis[c.datasetIndex]) + ' jawaban)' } } },
+      scales: { x: { stacked: true, max: 100, grid: { display: false }, border: { display: false }, ticks: { callback: v => v + '%' } }, y: { stacked: true, display: false } }
+    }
+  });
+  const rata = st.bidang.reduce((a, b) => a + b.akurasi, 0) / (st.bidang.length || 1);
+  const warnaJ = { MI: C.emas, MTs: C.daun, MA: C.hijau };
+  chart('chBidang', {
+    type: 'bar',
+    data: { labels: st.bidang.map(b => b.jenjang + ' ' + b.bidang), datasets: [{ label: 'Akurasi (%)', data: st.bidang.map(b => b.akurasi), backgroundColor: st.bidang.map(b => warnaJ[b.jenjang]), borderRadius: 4, barThickness: 14 }] },
+    options: {
+      indexAxis: 'y',
+      plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => c.raw + '% benar · ' + fmtN(st.bidang[c.dataIndex].latihan) + ' jawaban' } } },
+      scales: { x: { ...gridY, min: 0, max: 100, ticks: { callback: v => v + '%' } }, y: gridX }
+    },
+    plugins: [{ id: 'rata', afterDatasetsDraw(c) { const x = c.scales.x.getPixelForValue(rata); const { top, bottom } = c.chartArea; const g = c.ctx; g.save(); g.setLineDash([4, 4]); g.strokeStyle = C.tinta; g.beginPath(); g.moveTo(x, top); g.lineTo(x, bottom); g.stroke(); g.restore(); } }]
+  });
+  chart('chPC', {
+    type: 'bar',
+    data: { labels: st.pc.map(p => p.pc), datasets: [{ label: 'Siswa', data: st.pc.map(p => p.siswa), backgroundColor: C.daun, borderRadius: 4, barThickness: 14 }] },
+    options: { indexAxis: 'y', plugins: { legend: { display: false }, tooltip: { callbacks: { label: c => fmtN(c.raw) + ' siswa · ' + st.pc[c.dataIndex].madrasah + ' madrasah' } } }, scales: { x: gridY, y: gridX } }
+  });
+}
+
+function footer() {
+  return `<footer><div class="wrap"><span>© ${new Date().getFullYear()} Siap Juara · LP Maarif NU Jawa Tengah</span><span>${esc(KREDIT)}</span></div></footer>`;
+}
+
+/* ===================== MASUK & PENDAFTARAN ===================== */
+function viewMasuk() {
+  if (S.user) { location.hash = '#/app'; return; }
+  $('#view').innerHTML = `<div class="wrap page"><form class="form-card" id="fMasuk">
+    <h1>Masuk</h1><p class="intro">Untuk siswa, guru pembina, tutor, dan admin.</p>
+    <div class="alert-slot"></div>
+    <div class="field"><label for="u">Username</label><input class="input" id="u" name="username" autocomplete="username" required></div>
+    <div class="field"><label for="p">Kata sandi</label><input class="input" id="p" name="password" type="password" autocomplete="current-password" required></div>
+    <button class="btn btn-hijau" type="submit" style="width:100%">Masuk</button>
+    <div class="form-links"><a href="#/gabung">Siswa baru? Daftar dengan kode akses</a><a href="#/aktivasi">Guru pembina: aktivasi token</a></div>
+  </form></div>${footer()}`;
+  $('#fMasuk').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async d => {
+    const r = await api('login', d); simpanSesi(r.session, r.user); location.hash = '#/app';
+  }); };
+  $('#u').focus();
+}
+
+async function viewDaftar() {
+  const v = $('#view'); v.innerHTML = loading();
+  let meta; try { meta = await getMeta(); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  v.innerHTML = `<div class="wrap page"><form class="form-card lebar" id="fDaftar">
+    <h1>Daftarkan madrasah</h1><p class="intro">Diisi oleh operator atau kepala madrasah. Satu pendaftaran untuk satu jenjang.</p>
+    <div class="alert-slot"></div>
+    <div class="field"><label for="nm">Nama madrasah</label><input class="input" id="nm" name="nama" placeholder="Contoh: MTs NU Nurul Huda Kudus" required></div>
+    <div class="grid2">
+      <div class="field"><label for="jj">Jenjang</label><select class="input" id="jj" name="jenjang" required><option value="">Pilih jenjang</option><option>MI</option><option>MTs</option><option>MA</option></select></div>
+      <div class="field"><label for="pc">PC LP Maarif</label><select class="input" id="pc" name="pc" required><option value="">Pilih PC</option>${meta.pc.map(p => `<option>${esc(p)}</option>`).join('')}</select></div>
+    </div>
+    <div class="field"><label for="al">Alamat</label><input class="input" id="al" name="alamat"></div>
+    <div class="grid2">
+      <div class="field"><label for="op">Nama operator</label><input class="input" id="op" name="operator" required></div>
+      <div class="field"><label for="kt">Nomor WhatsApp</label><input class="input" id="kt" name="kontak" inputmode="tel" required></div>
+      <div class="field"><label for="em">Email madrasah</label><input class="input" id="em" name="email" type="email" required><p class="hint">Token akses dikirim ke email ini.</p></div>
+      <div class="field"><label for="js">Jumlah siswa yang dibina</label><input class="input" id="js" name="jumlah_siswa" type="number" min="1" max="500" value="20" required><p class="hint" id="estimasi"></p></div>
+    </div>
+    <button class="btn btn-hijau" type="submit">Kirim pendaftaran</button>
+  </form></div>${footer()}`;
+  const est = () => { const n = Number($('#js').value) || 0; $('#estimasi').textContent = meta.biaya_per_siswa ? 'Perkiraan iuran: ' + fmtRp(n * meta.biaya_per_siswa) : ''; };
+  $('#js').oninput = est; est();
+  $('#fDaftar').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async d => {
+    const r = await api('registerMadrasah', d);
+    localStorage.setItem('sj_daftar', JSON.stringify({ id: r.id, email: d.email }));
+    v.innerHTML = `<div class="wrap page"><div class="form-card">
+      <h1>Pendaftaran diterima</h1>
+      <p class="intro">Simpan nomor pendaftaran ini untuk mengecek status dan mengunggah bukti bayar.</p>
+      <div class="token-besar">${esc(r.id)}</div>
+      <dl class="kv"><dt>Madrasah</dt><dd>${esc(r.nama)}</dd><dt>Tagihan</dt><dd>${fmtRp(r.nominal)}</dd><dt>Rekening</dt><dd>${esc(r.rekening)}</dd></dl>
+      <div class="alert info">Setelah transfer, buka <b>Cek status</b> dan unggah bukti pembayaran.</div>
+      <a class="btn btn-hijau" href="#/status">Unggah bukti pembayaran</a>
+    </div></div>${footer()}`;
+  }); };
+}
+
+function viewStatus() {
+  const simpan = JSON.parse(localStorage.getItem('sj_daftar') || '{}');
+  const v = $('#view');
+  v.innerHTML = `<div class="wrap page"><form class="form-card" id="fStatus">
+    <h1>Cek status pendaftaran</h1><p class="intro">Masukkan nomor pendaftaran dan email madrasah.</p>
+    <div class="alert-slot"></div>
+    <div class="grid2">
+      <div class="field"><label for="sid">Nomor pendaftaran</label><input class="input" id="sid" name="id" value="${esc(simpan.id || '')}" placeholder="MD-XXXXXX" required></div>
+      <div class="field"><label for="sem">Email madrasah</label><input class="input" id="sem" name="email" type="email" value="${esc(simpan.email || '')}" required></div>
+    </div>
+    <button class="btn btn-hijau" type="submit">Cek status</button>
+    <div id="hasilStatus"></div>
+  </form></div>${footer()}`;
+  const tampil = r => {
+    const pb = r.pembayaran || {};
+    const bolehUnggah = pb.status === 'Menunggu bayar' || pb.status === 'Ditolak' || pb.status === 'Menunggu verifikasi';
+    $('#hasilStatus').innerHTML = `<hr style="border:0;border-top:1px solid var(--garis);margin:24px 0">
+      <h3 style="font-size:1.3rem">${esc(r.nama)}</h3>
+      <dl class="kv"><dt>Jenjang · PC</dt><dd>${esc(r.jenjang)} · ${esc(r.pc)}</dd><dt>Status madrasah</dt><dd>${chipStatus(r.status)}</dd>
+      <dt>Tagihan</dt><dd>${fmtRp(pb.nominal)} ${chipStatus(pb.status)}</dd>
+      ${pb.catatan ? `<dt>Catatan admin</dt><dd>${esc(pb.catatan)}</dd>` : ''}
+      ${r.token ? `<dt>Token</dt><dd>${esc(r.token.status)}, kuota ${r.token.kuota} siswa, berlaku sampai ${fmtTgl(r.token.berlaku_sampai)}</dd>` : ''}</dl>
+      ${r.status === 'Token dirilis' ? `<div class="alert ok">Token sudah dikirim ke email madrasah. Guru pembina dapat <a href="#/aktivasi">mengaktifkan token</a>.</div>` : ''}
+      ${bolehUnggah ? `<div class="alert info">Rekening: ${esc(r.rekening)}</div>
+        <div class="field"><label for="bukti">Unggah bukti pembayaran (JPG, PNG, atau PDF, maks. 5 MB)</label><input class="input" id="bukti" type="file" accept="image/png,image/jpeg,image/webp,application/pdf"></div>
+        <button class="btn btn-emas" type="button" id="btnBukti">${pb.bukti ? 'Ganti bukti pembayaran' : 'Unggah bukti pembayaran'}</button>` : ''}`;
+    const b = $('#btnBukti');
+    if (b) b.onclick = async () => {
+      const f = $('#bukti').files[0];
+      if (!f) { toast('Pilih berkas bukti pembayaran dulu.', true); return; }
+      if (f.size > 5 * 1024 * 1024) { toast('Ukuran berkas maksimal 5 MB.', true); return; }
+      b.disabled = true; b.textContent = 'Mengunggah…';
+      try {
+        const base64 = await new Promise((ok, no) => { const rd = new FileReader(); rd.onload = () => ok(rd.result); rd.onerror = no; rd.readAsDataURL(f); });
+        await api('uploadBukti', { id: $('#sid').value, email: $('#sem').value, fileName: f.name, mime: f.type, base64 });
+        toast('Bukti pembayaran terkirim. Admin akan memverifikasi.');
+        tampil(await api('cekStatus', { id: $('#sid').value, email: $('#sem').value }));
+      } catch (e) { toast(e.message, true); b.disabled = false; b.textContent = 'Unggah bukti pembayaran'; }
+    };
+  };
+  $('#fStatus').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async d => {
+    const r = await api('cekStatus', d);
+    localStorage.setItem('sj_daftar', JSON.stringify({ id: d.id, email: d.email }));
+    tampil(r);
+  }); };
+  if (simpan.id && simpan.email) $('#fStatus').requestSubmit();
+}
+
+function chipStatus(s) {
+  const map = { 'Aktif': '', 'Terverifikasi': '', 'Terjawab': '', 'Buka': '', 'Token dirilis': 'biru', 'Menunggu verifikasi': 'emas', 'Menunggu bayar': 'abu', 'Menunggu': 'emas', 'Ditolak': 'merah', 'Dicabut': 'merah', 'Kedaluwarsa': 'abu', 'Tutup': 'abu' };
+  return `<span class="chip ${map[s] ?? 'abu'}">${esc(s || '-')}</span>`;
+}
+
+function viewAktivasi() {
+  $('#view').innerHTML = `<div class="wrap page"><form class="form-card" id="fAkt">
+    <h1>Aktivasi token</h1><p class="intro">Untuk guru pembina. Token dikirim admin ke email madrasah setelah iuran diverifikasi.</p>
+    <div class="alert-slot"></div>
+    <div class="field"><label for="tk">Token madrasah</label><input class="input" id="tk" name="token" placeholder="SJ-XXXX-XXXX" style="text-transform:uppercase;letter-spacing:.05em" required></div>
+    <div class="field"><label for="an">Nama lengkap guru pembina</label><input class="input" id="an" name="nama" required></div>
+    <div class="grid2">
+      <div class="field"><label for="au">Username</label><input class="input" id="au" name="username" autocomplete="username" required><p class="hint">Huruf kecil, angka, titik.</p></div>
+      <div class="field"><label for="ap">Kata sandi</label><input class="input" id="ap" name="password" type="password" minlength="6" autocomplete="new-password" required></div>
+    </div>
+    <button class="btn btn-hijau" type="submit" style="width:100%">Aktifkan dan buat akun</button>
+  </form></div>${footer()}`;
+  $('#fAkt').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async d => {
+    const r = await api('aktivasiToken', d); simpanSesi(r.session, r.user);
+    location.hash = '#/app';
+    setTimeout(() => modal(`<h3>Akun guru pembina aktif</h3><p>Bagikan kode akses berikut kepada siswa untuk mendaftar di menu <b>Daftar sebagai siswa</b>.</p><div class="token-besar">${esc(r.kode)}</div><button class="btn btn-hijau" onclick="tutupModal()">Mengerti</button>`), 300);
+  }); };
+}
+
+async function viewGabung() {
+  const v = $('#view'); v.innerHTML = loading();
+  let meta; try { meta = await getMeta(); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  v.innerHTML = `<div class="wrap page"><form class="form-card" id="fGabung">
+    <h1>Daftar sebagai siswa</h1><p class="intro">Minta kode akses dari guru pembina madrasahmu.</p>
+    <div class="alert-slot"></div>
+    <div class="field"><label for="kd">Kode akses</label><input class="input" id="kd" name="kode" placeholder="MTS-XXXXXX" style="text-transform:uppercase;letter-spacing:.05em" required></div>
+    <div class="field"><label for="gn">Nama lengkap</label><input class="input" id="gn" name="nama" required></div>
+    <div class="grid2">
+      <div class="field"><label for="gk">Kelas</label><input class="input" id="gk" name="kelas" placeholder="Contoh: VIII" required></div>
+      <div class="field"><label for="gb">Bidang lomba</label><select class="input" id="gb" name="bidang" required><option value="">Isi kode akses dulu</option></select></div>
+      <div class="field"><label for="gu">Username</label><input class="input" id="gu" name="username" autocomplete="username" required></div>
+      <div class="field"><label for="gp">Kata sandi</label><input class="input" id="gp" name="password" type="password" minlength="6" autocomplete="new-password" required></div>
+    </div>
+    <button class="btn btn-hijau" type="submit" style="width:100%">Daftar dan mulai belajar</button>
+  </form></div>${footer()}`;
+  const isiBidang = () => {
+    const pre = $('#kd').value.trim().toUpperCase().split('-')[0];
+    const j = { MI: 'MI', MTS: 'MTs', MA: 'MA' }[pre];
+    const sel = $('#gb');
+    sel.innerHTML = j ? `<option value="">Pilih bidang ${j}</option>` + meta.bidang[j].map(b => `<option>${b}</option>`).join('') : '<option value="">Isi kode akses dulu</option>';
+  };
+  $('#kd').oninput = isiBidang;
+  $('#fGabung').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async d => {
+    const r = await api('registerSiswa', d); simpanSesi(r.session, r.user); location.hash = '#/app'; toast('Selamat datang, ' + r.user.nama + '!');
+  }); };
+}
+
+/* ===================== DASBOR ===================== */
+async function viewApp() {
+  if (!S.user) { location.hash = '#/masuk'; return; }
+  const r = S.user.role;
+  if (r === 'siswa') return dashSiswa();
+  if (r === 'pembina') return dashPembina();
+  if (r === 'tutor') return dashTutor();
+  return dashAdmin();
+}
+function appHead(judul, sub, kanan) {
+  return `<section class="app-head"><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;align-items:end;flex-wrap:wrap"><div><h1>${judul}</h1><p>${sub}</p></div><div>${kanan || ''}</div></div></section>`;
+}
+function kpi(items, cls) { return `<div class="kpi ${cls || ''}">${items.map(([n, l]) => `<div><b>${n}</b><span>${esc(l)}</span></div>`).join('')}</div>`; }
+function klinikHtml(list) {
+  if (!list || !list.length) return '<p class="kosong">Belum ada jadwal Zoom klinik.</p>';
+  return `<ul class="list">${list.map(k => `<li><div style="display:flex;justify-content:space-between;gap:10px"><b>${fmtTgl(k.tanggal)}</b><span class="small muted">${esc(k.waktu)} WIB</span></div><div>${esc(k.judul)}</div>${k.link_zoom ? `<a class="small" href="${esc(/^https?:/.test(k.link_zoom) ? k.link_zoom.split(' ')[0] : '#')}" target="_blank" rel="noopener">Buka tautan Zoom</a>` : ''}</li>`).join('')}</ul>`;
+}
+
+/* ---------- Siswa ---------- */
+async function dashSiswa() {
+  const v = $('#view'); v.innerHTML = loading();
+  let d; try { d = await api('siswaDashboard'); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  const u = d.user, st = d.stats;
+  const tuntas = d.topik.filter(t => t.mastery.status >= 2).length;
+  const lanjut = d.topik.find(t => t.mastery.status < 2) || d.topik[0];
+  v.innerHTML = appHead(`Assalamu'alaikum, ${esc(u.nama.split(' ')[0])}`, `${esc(u.madrasah)} · ${esc(u.jenjang)} kelas ${esc(u.kelas)} · Bidang ${esc(u.bidang)}`,
+    `<span class="chip emas" style="font-size:.9rem;padding:6px 14px">Level ${esc(u.level)}</span>`) + `
+  <div class="wrap app-body">
+    ${kpi([[fmtN(st.latihan), 'Jawaban dikerjakan'], [st.akurasi + '%', 'Akurasi'], [st.kemandirian, 'Rata-rata lapis bantuan (0 = mandiri)'], [tuntas + '/' + d.topik.length, 'Topik tuntas'], [d.peringkat.posisi ? '#' + d.peringkat.posisi + ' dari ' + d.peringkat.dari : '-', 'Peringkat di madrasah']])}
+    <div class="two">
+      <div class="stack">
+        <div class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:8px">
+            <div><h3>Jalur topik ${esc(u.bidang)}</h3><p class="sub" style="margin:0">Kerjakan berurutan; satu topik per pekan.</p></div>
+            ${lanjut ? `<a class="btn btn-emas btn-kecil" href="#/latihan/${esc(lanjut.id)}">Lanjutkan: ${esc(lanjut.judul)}</a>` : ''}
+          </div>
+          <ol class="topik-list">${d.topik.map(t => `<li class="st${t.mastery.status}" data-id="${esc(t.id)}" tabindex="0" role="link">
+            <div><b>${esc(t.judul)}</b><div class="small muted">${t.jumlahSoal} soal · dicoba ${t.mastery.cakupan}% · akurasi ${t.mastery.akurasi}%</div><div class="bar ${t.mastery.status === 3 ? 'emas' : ''}"><i style="width:${t.mastery.cakupan}%"></i></div></div>
+            ${chipMastery(t.mastery.status)}</li>`).join('')}</ol>
+        </div>
+        <div class="panel"><h3>Aktivitas 8 pekan terakhir</h3><p class="sub">Jumlah jawaban per pekan dan akurasinya</p><div class="chart short"><canvas id="chSW"></canvas></div></div>
+      </div>
+      <div class="stack">
+        <div class="panel"><h3>Zoom klinik berikutnya</h3><p class="sub">Bidang ${esc(u.bidang)} ${esc(u.jenjang)}</p>${klinikHtml(d.klinik)}</div>
+        <div class="panel"><h3>Penyebab jawaban salah</h3><p class="sub">Dari refleksi setelah menjawab salah</p>${Object.keys(d.jenisSalah).length ? '<div class="chart short"><canvas id="chJS"></canvas></div>' : '<p class="kosong">Belum ada refleksi.</p>'}</div>
+        <div class="panel"><h3>Papan skor madrasah</h3><p class="sub">Bidang ${esc(u.bidang)}, minimal 10 jawaban</p>
+          ${d.peringkat.top.length ? `<ol class="rank">${d.peringkat.top.map(p => `<li><div class="nm">${esc(p.nama)}${p.saya ? ' <span class="chip">Kamu</span>' : ''}</div><span class="sk">${p.skor}</span></li>`).join('')}</ol>` : '<p class="kosong">Kerjakan minimal 10 soal untuk masuk papan skor.</p>'}</div>
+        <div class="panel"><h3>Pertanyaanku ke tutor</h3>${d.forum.length ? `<ul class="list">${d.forum.map(f => `<li><div style="display:flex;justify-content:space-between;gap:8px"><span>${esc(f.pertanyaan)}</span>${chipStatus(f.status)}</div>${f.jawaban ? `<div class="small" style="margin-top:6px;background:var(--mint);padding:10px;border-radius:8px">${esc(f.jawaban)}</div>` : ''}</li>`).join('')}</ul>` : '<p class="kosong">Belum ada pertanyaan. Tombol Tanya tutor muncul setelah pembahasan dibuka.</p>'}</div>
+      </div>
+    </div>
+  </div>${footer()}`;
+  $$('.topik-list li').forEach(li => { const go = () => location.hash = '#/latihan/' + li.dataset.id; li.onclick = go; li.onkeydown = e => { if (e.key === 'Enter') go(); }; });
+  chart('chSW', { data: { labels: d.weekly.map(w => w.label), datasets: [
+    { type: 'bar', label: 'Jawaban', data: d.weekly.map(w => w.latihan), backgroundColor: C.mint, borderRadius: 6, yAxisID: 'y' },
+    { type: 'line', label: 'Akurasi (%)', data: d.weekly.map(w => w.latihan ? w.akurasi : null), borderColor: C.emas, backgroundColor: C.emas, tension: .3, yAxisID: 'y1', spanGaps: true }
+  ] }, options: { plugins: { legend: { position: 'bottom' } }, scales: { x: gridX, y: gridY, y1: { position: 'right', min: 0, max: 100, grid: { display: false }, border: { display: false } } } } });
+  if (Object.keys(d.jenisSalah).length) chart('chJS', { type: 'doughnut', data: { labels: Object.keys(d.jenisSalah).map(k => 'Salah ' + k), datasets: [{ data: Object.values(d.jenisSalah), backgroundColor: [C.hijau, C.emas, C.daun, C.langit], borderColor: '#fff', borderWidth: 3 }] }, options: { cutout: '60%', plugins: { legend: { position: 'right' } } } });
+}
+function chipMastery(s) { return [`<span class="chip abu">Belum mulai</span>`, `<span class="chip">Sedang belajar</span>`, `<span class="chip" style="background:var(--daun);color:#fff">Tuntas</span>`, `<span class="chip emas">Mandiri</span>`][s]; }
+
+/* ---------- Latihan ---------- */
+function ytEmbed(url) {
+  const m = String(url || '').match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+  return m ? 'https://www.youtube-nocookie.com/embed/' + m[1] : '';
+}
+async function viewLatihan(topikId) {
+  if (!S.user) { location.hash = '#/masuk'; return; }
+  const v = $('#view'); v.innerHTML = loading('Menyiapkan latihan…');
+  let d; try { d = await api('getTopik', { topik_id: topikId }); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  const L = S.latihan = { topik: d.topik, soal: d.soal, idx: Math.max(0, d.soal.findIndex(s => s.skorTerbaik === 0)), status: {} };
+  d.soal.forEach(s => { L.status[s.id] = s.skorTerbaik > 0 ? 'benar' : (s.dicoba ? 'coba' : ''); });
+  const emb = ytEmbed(d.topik.video_url);
+  v.innerHTML = appHead(esc(d.topik.judul), `${esc(d.topik.jenjang)} · ${esc(d.topik.bidang)} · ${d.soal.length} soal`, `<a class="btn btn-garis btn-kecil" style="color:#fff" href="#/app">Kembali ke dasbor</a>`) + `
+  <div class="wrap app-body">
+    <div class="latihan">
+      <div class="stack">
+        <div class="panel"><div class="soal-nav" id="nav-soal" aria-label="Daftar soal"></div><div id="soalBox"></div></div>
+      </div>
+      <div class="stack">
+        <div class="panel"><h3>Video materi</h3><p class="sub">${esc(d.topik.ringkasan)}</p>${emb ? `<iframe class="video" src="${emb}" title="Video ${esc(d.topik.judul)}" allowfullscreen loading="lazy"></iframe>` : '<div class="video-kosong">Video untuk topik ini belum diunggah tutor.</div>'}</div>
+        <div class="panel" id="tanggaBox"></div>
+      </div>
+    </div>
+  </div>${footer()}`;
+  tampilSoal();
+}
+function navSoal() {
+  const L = S.latihan;
+  $('#nav-soal').innerHTML = L.soal.map((s, i) => `<button class="${i === L.idx ? 'aktif' : (L.status[s.id] || '')}" data-i="${i}" aria-label="Soal ${i + 1}${L.status[s.id] === 'benar' ? ', sudah benar' : ''}">${i + 1}</button>`).join('');
+  $$('#nav-soal button').forEach(b => b.onclick = () => { L.idx = Number(b.dataset.i); tampilSoal(); });
+}
+function tampilSoal() {
+  const L = S.latihan; clearInterval(L.timer);
+  const s = L.soal[L.idx];
+  if (!s) { $('#soalBox').innerHTML = '<p class="kosong">Belum ada soal untuk topik ini.</p>'; $('#tanggaBox').innerHTML = ''; navSoal(); return; }
+  L.cur = { id: s.id, lapis: 0, salah: 0, mulai: Date.now(), hint: {}, selesai: false };
+  navSoal();
+  $('#soalBox').innerHTML = `
+    <div style="display:flex;gap:8px;flex-wrap:wrap"><span class="chip ${s.kesulitan === 'sulit' ? 'emas' : s.kesulitan === 'sedang' ? 'biru' : ''}">${esc(s.kesulitan)}</span>${s.konteks ? `<span class="chip abu">${esc(s.konteks)}</span>` : ''}${L.status[s.id] === 'benar' ? '<span class="chip">Sudah pernah benar</span>' : ''}</div>
+    <p class="soal-teks">${esc(s.pertanyaan)}</p>
+    <form id="fJawab"><fieldset style="border:0;padding:0;margin:0"><legend class="sr">Pilihan jawaban</legend><div class="opsi">${s.opsi.map((o, i) => { const h = 'ABCD'[i]; return `<label data-h="${h}"><input type="radio" name="j" value="${h}"><span class="hrf">${h}</span><span>${esc(o)}</span></label>`; }).join('')}</div></fieldset>
+    <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap"><button class="btn btn-hijau" type="submit">Kirim jawaban</button>${L.idx < L.soal.length - 1 ? '<button class="btn btn-tipis" type="button" id="lewati">Soal berikutnya</button>' : ''}</div></form>
+    <div id="hasilBox"></div>`;
+  $('#fJawab').onsubmit = e => { e.preventDefault(); jawab(); };
+  const lw = $('#lewati'); if (lw) lw.onclick = () => { L.idx++; tampilSoal(); };
+  tangga();
+  L.timer = setInterval(tangga, 1000);
+}
+function tangga() {
+  const L = S.latihan, c = L.cur; if (!c) return;
+  const det = Math.floor((Date.now() - c.mulai) / 1000);
+  const bisa = [true, c.salah >= 1 || det >= 180 || c.lapis >= 1, c.lapis >= 1, c.lapis >= 2 || c.salah >= 2];
+  const sisa = Math.max(0, 180 - det);
+  const item = (n, judul, syarat) => {
+    const buka = c.lapis >= n;
+    return `<div class="anak-tangga ${buka ? 'buka' : ''}"><div class="judul"><span>${n}. ${judul}</span>${buka ? '<span class="chip emas">Dibuka</span>' : (bisa[n] && !c.selesai ? `<button class="btn btn-tipis btn-kecil" data-l="${n}">Buka</button>` : `<span class="syarat">Terbuka ${syarat}</span>`)}</div>${buka && c.hint[n] ? `<div class="isi">${esc(c.hint[n].isi)}${n === 3 && c.hint[3].kunci ? `<div style="margin-top:8px"><b>Kunci: ${esc(c.hint[3].kunci)}</b></div>` : ''}</div>` : ''}</div>`;
+  };
+  $('#tanggaBox').innerHTML = `<div style="display:flex;justify-content:space-between;align-items:end;margin-bottom:14px"><div><h3>Tangga bantuan</h3><p class="sub" style="margin:0">Skor maksimal soal ini sekarang</p></div><span class="skor-maks">${[100, 80, 60, 30][c.lapis]}</span></div>
+    <div class="tangga">
+      ${item(1, 'Petunjuk konsep', sisa > 0 && c.salah < 1 ? `dalam ${Math.floor(sisa / 60)}:${String(sisa % 60).padStart(2, '0')} atau setelah 1 kali salah` : 'setelah 1 kali salah')}
+      ${item(2, 'Langkah awal', 'setelah petunjuk konsep')}
+      ${item(3, 'Pembahasan lengkap', 'setelah langkah awal atau 2 kali salah')}
+      <div class="anak-tangga"><div class="judul"><span>4. Tanya tutor</span>${c.lapis >= 3 ? '<button class="btn btn-tipis btn-kecil" id="btnTanya">Tulis pertanyaan</button>' : '<span class="syarat">Terbuka setelah pembahasan</span>'}</div></div>
+    </div>`;
+  $$('#tanggaBox [data-l]').forEach(b => b.onclick = () => bukaLapis(Number(b.dataset.l)));
+  const bt = $('#btnTanya'); if (bt) bt.onclick = tanyaTutor;
+}
+async function bukaLapis(n) {
+  const L = S.latihan, c = L.cur;
+  try {
+    for (let i = c.lapis + 1; i <= n; i++) { c.hint[i] = await api('getHint', { soal_id: c.id, lapis: i }); c.lapis = i; }
+    tangga();
+  } catch (e) { toast(e.message, true); }
+}
+async function jawab() {
+  const L = S.latihan, c = L.cur;
+  const pil = $('input[name=j]:checked');
+  if (!pil) { toast('Pilih salah satu jawaban dulu.', true); return; }
+  const btn = $('#fJawab button[type=submit]'); btn.disabled = true;
+  try {
+    const r = await api('submitJawaban', { soal_id: c.id, jawaban: pil.value, lapis: c.lapis, durasi: Math.floor((Date.now() - c.mulai) / 1000) });
+    $$('.opsi label').forEach(l => l.classList.remove('betul', 'keliru'));
+    if (r.benar) {
+      c.selesai = true; clearInterval(L.timer);
+      L.status[c.id] = 'benar';
+      pil.closest('label').classList.add('betul');
+      $$('.opsi input').forEach(i => i.disabled = true);
+      const idxKembar = r.kembar_id ? L.soal.findIndex(s => s.id === r.kembar_id) : -1;
+      $('#hasilBox').innerHTML = `<div class="hasil ok"><b>Benar. Skor ${r.skor}.</b>${r.pembahasan ? `<p class="small" style="margin-top:6px">${esc(r.pembahasan)}</p>` : ''}
+        <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">${idxKembar >= 0 ? `<button class="btn btn-emas btn-kecil" id="kembar">Kerjakan soal kembar</button>` : ''}${L.idx < L.soal.length - 1 ? '<button class="btn btn-hijau btn-kecil" id="lanjut">Soal berikutnya</button>' : '<a class="btn btn-hijau btn-kecil" href="#/app">Selesai, kembali ke dasbor</a>'}</div></div>`;
+      if (idxKembar >= 0) $('#kembar').onclick = () => { L.idx = idxKembar; tampilSoal(); };
+      const lj = $('#lanjut'); if (lj) lj.onclick = () => { L.idx++; tampilSoal(); };
+      btn.classList.add('hidden'); navSoal(); tangga();
+    } else {
+      c.salah++; L.status[c.id] = L.status[c.id] || 'coba';
+      pil.closest('label').classList.add('keliru');
+      $('#hasilBox').innerHTML = `<div class="hasil salah"><b>Belum tepat.</b> ${c.salah >= 2 ? 'Pembahasan sudah bisa dibuka di tangga bantuan.' : 'Petunjuk konsep sekarang bisa dibuka.'}
+        <p class="small" style="margin-top:8px">Apa yang paling mungkin membuatmu salah?</p>
+        <div class="refleksi">${['konsep', 'hitung', 'baca soal', 'waktu'].map(j => `<button class="btn btn-tipis btn-kecil" data-j="${j}">Salah ${j}</button>`).join('')}</div></div>`;
+      $$('.refleksi button').forEach(b => b.onclick = async () => {
+        try { await api('refleksi', { attempt_id: r.attempt_id, jenis: b.dataset.j }); $('.refleksi').innerHTML = '<span class="small">Terima kasih, refleksi tersimpan.</span>'; } catch (e) { toast(e.message, true); }
+      });
+      btn.disabled = false; navSoal(); tangga();
+    }
+  } catch (e) { toast(e.message, true); btn.disabled = false; }
+}
+function tanyaTutor() {
+  const c = S.latihan.cur;
+  modal(`<h3>Tanya tutor</h3><form id="fTanya"><div class="field"><label for="tq">Bagian mana yang masih membingungkan?</label><textarea class="input" id="tq" name="pertanyaan" rows="4" required></textarea></div>
+    <div style="display:flex;gap:8px"><button class="btn btn-hijau" type="submit">Kirim pertanyaan</button><button class="btn btn-tipis" type="button" onclick="tutupModal()">Batal</button></div></form>`);
+  $('#fTanya').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async d => {
+    await api('tanyaTutor', { soal_id: c.id, pertanyaan: d.pertanyaan }); tutupModal(); toast('Pertanyaan terkirim ke tutor.');
+  }); };
+}
+
+/* ---------- Guru pembina ---------- */
+async function dashPembina(bidang) {
+  const v = $('#view'); if (!bidang) v.innerHTML = loading();
+  let d; try { d = await api('pembinaDashboard', { bidang }); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  bersihChart();
+  const m = d.madrasah, t = d.token, st = d.ringkas.stats;
+  const pakai = t ? Math.round(t.terpakai / t.kuota * 100) : 0;
+  v.innerHTML = appHead(esc(m.nama), `Guru pembina: ${esc(d.user.nama)} · ${esc(m.jenjang)} · PC ${esc(m.pc)}`, chipStatus(m.status)) + `
+  <div class="wrap app-body">
+    ${kpi([[fmtN(d.ringkas.siswa), 'Siswa terdaftar'], [fmtN(d.ringkas.aktif7), 'Aktif 7 hari terakhir'], [`<span style="color:${d.ringkas.perluBantu ? C.merah : C.hijau}">${fmtN(d.ringkas.perluBantu)}</span>`, 'Perlu dibantu'], [st.akurasi + '%', 'Akurasi rata-rata'], [st.kemandirian, 'Rata-rata lapis bantuan']])}
+    <div class="two">
+      <div class="stack">
+        <div class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px"><div><h3>Peta penguasaan topik</h3><p class="sub" style="margin:0">Setiap kotak = satu siswa pada satu topik</p></div>
+            <div class="tabs" style="margin:0" role="tablist">${d.heatmap.bidangList.map(b => `<button class="tab" role="tab" aria-selected="${b === d.heatmap.bidang}" data-b="${esc(b)}">${esc(b)}</button>`).join('')}</div></div>
+          <div style="margin-top:16px">${heatmapHtml(d.heatmap)}</div>
+          <div class="legend"><span><i class="h0"></i>Belum mulai</span><span><i class="h1"></i>Sedang belajar</span><span><i class="h2"></i>Tuntas</span><span><i class="h3"></i>Mandiri</span></div>
+        </div>
+        <div class="panel"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h3>Daftar siswa</h3><label style="margin:0;font-weight:500;display:flex;gap:8px;align-items:center"><input type="checkbox" id="fltBantu"> Hanya yang perlu dibantu</label></div>
+          <div class="tbl-wrap" style="margin-top:12px"><table class="tbl"><thead><tr><th>Nama</th><th>Bidang</th><th class="num">Jawaban</th><th class="num">Akurasi</th><th class="num">Lapis</th><th>Terakhir</th><th>Level</th></tr></thead><tbody id="tbSiswa"></tbody></table></div></div>
+      </div>
+      <div class="stack">
+        <div class="panel"><h3>Kuota akses</h3>${t ? `<p class="sub">Berlaku sampai ${fmtTgl(t.berlaku_sampai)}</p><div style="display:flex;justify-content:space-between;font-weight:700"><span>${t.terpakai} dari ${t.kuota} siswa</span><span>${pakai}%</span></div><div class="bar ${pakai >= 90 ? 'emas' : ''}" style="height:10px"><i style="width:${pakai}%"></i></div>${pakai >= 90 ? '<p class="small" style="margin-top:8px;color:var(--merah)">Kuota hampir penuh. Hubungi admin untuk menambah kuota.</p>' : ''}` : '<p class="kosong">Token belum tersedia.</p>'}</div>
+        <div class="panel"><div style="display:flex;justify-content:space-between;align-items:center"><h3>Kode akses siswa</h3><button class="btn btn-emas btn-kecil" id="btnKode">Buat kode baru</button></div>
+          <p class="sub">Bagikan kode yang berstatus Buka. Tutup kode yang tersebar ke luar madrasah.</p>
+          <ul class="list">${d.kode.map(k => `<li style="display:flex;justify-content:space-between;align-items:center;gap:8px"><button class="btn btn-tipis btn-kecil" data-salin="${esc(k.kode)}" title="Salin kode" style="font-family:var(--display);letter-spacing:.04em">${esc(k.kode)}</button>${chipStatus(k.status)}<button class="btn btn-kecil ${k.status === 'Buka' ? 'btn-merah' : 'btn-tipis'}" data-kode="${esc(k.kode)}" data-st="${k.status === 'Buka' ? 'Tutup' : 'Buka'}">${k.status === 'Buka' ? 'Tutup' : 'Buka lagi'}</button></li>`).join('')}</ul></div>
+        <div class="panel"><h3>Aktivitas madrasah</h3><p class="sub">Jawaban per pekan</p><div class="chart short"><canvas id="chPW"></canvas></div></div>
+        <div class="panel"><h3>Siswa per level</h3><div class="chart short"><canvas id="chPL"></canvas></div></div>
+        <div class="panel"><h3>Zoom klinik ${esc(m.jenjang)}</h3>${klinikHtml(d.klinik)}</div>
+      </div>
+    </div>
+  </div>${footer()}`;
+  const isiTabel = () => {
+    const only = $('#fltBantu').checked;
+    $('#tbSiswa').innerHTML = d.siswa.filter(s => !only || s.perluBantu).map(s => `<tr>
+      <td class="nama"><b>${esc(s.nama)}</b><div class="small muted">${esc(s.username)} · kelas ${esc(s.kelas)}</div>${s.perluBantu ? `<span class="chip merah" style="margin-top:4px">${esc(s.alasan)}</span>` : ''}</td>
+      <td>${esc(s.bidang)}</td><td class="num">${fmtN(s.stats.latihan)}</td><td class="num">${s.stats.akurasi}%</td><td class="num">${s.stats.kemandirian}</td><td class="small nowrap">${relatif(s.stats.terakhir)}</td>
+      <td><select class="input" style="padding:6px 8px;width:auto" data-uid="${esc(s.id)}" aria-label="Level ${esc(s.nama)}">${['Rintisan', 'Berkembang', 'Kompetitif'].map(l => `<option ${l === s.level ? 'selected' : ''}>${l}</option>`).join('')}</select></td></tr>`).join('') || '<tr><td colspan="7" class="kosong">Tidak ada siswa.</td></tr>';
+    $$('#tbSiswa select').forEach(sel => sel.onchange = async () => { try { await api('ubahLevel', { user_id: sel.dataset.uid, level: sel.value }); toast('Level diperbarui.'); } catch (e) { toast(e.message, true); } });
+  };
+  $('#fltBantu').onchange = isiTabel; isiTabel();
+  $$('[data-b]').forEach(b => b.onclick = () => dashPembina(b.dataset.b));
+  $$('[data-salin]').forEach(b => b.onclick = () => salin(b.dataset.salin));
+  $$('[data-kode]').forEach(b => b.onclick = async () => { try { await api('ubahStatusKode', { kode: b.dataset.kode, status: b.dataset.st }); toast('Kode ' + (b.dataset.st === 'Tutup' ? 'ditutup' : 'dibuka lagi') + '.'); dashPembina(d.heatmap.bidang); } catch (e) { toast(e.message, true); } });
+  $('#btnKode').onclick = async () => { try { const r = await api('buatKode'); modal(`<h3>Kode akses baru</h3><p>Bagikan kepada siswa ${esc(m.jenjang)} untuk mendaftar.</p><div class="token-besar">${esc(r.kode)}</div><div style="display:flex;gap:8px"><button class="btn btn-hijau" onclick="salin('${esc(r.kode)}')">Salin kode</button><button class="btn btn-tipis" onclick="tutupModal();dashPembina('${esc(d.heatmap.bidang)}')">Selesai</button></div>`); } catch (e) { toast(e.message, true); } };
+  chart('chPW', { type: 'bar', data: { labels: d.weekly.map(w => w.label), datasets: [{ label: 'Jawaban', data: d.weekly.map(w => w.latihan), backgroundColor: C.daun, borderRadius: 6 }] }, options: { plugins: { legend: { display: false } }, scales: { x: gridX, y: gridY } } });
+  chart('chPL', { type: 'doughnut', data: { labels: Object.keys(d.level), datasets: [{ data: Object.values(d.level), backgroundColor: [C.mint, C.daun, C.emas], borderColor: '#fff', borderWidth: 3 }] }, options: { cutout: '60%', plugins: { legend: { position: 'right' } } } });
+}
+function heatmapHtml(h) {
+  if (!h.baris.length) return '<p class="kosong">Belum ada siswa di bidang ini.</p>';
+  const cols = `minmax(120px,190px) repeat(${h.topik.length}, minmax(34px,1fr))`;
+  const label = ['Belum mulai', 'Sedang belajar', 'Tuntas', 'Mandiri'];
+  return `<div class="heat"><div class="row" style="grid-template-columns:${cols}"><span></span>${h.topik.map(t => `<span class="hd" title="${esc(t)}">${esc(t)}</span>`).join('')}</div>
+    ${h.baris.map(b => `<div class="row" style="grid-template-columns:${cols}"><span class="nm" title="${esc(b.nama)}">${esc(b.nama)}</span>${b.nilai.map((n, i) => `<span class="cell h${n}" title="${esc(b.nama)} · ${esc(h.topik[i])}: ${label[n]}"></span>`).join('')}</div>`).join('')}</div>`;
+}
+
+/* ---------- Tutor ---------- */
+async function dashTutor(tab) {
+  const v = $('#view'); v.innerHTML = loading();
+  let d; try { d = await api('tutorDashboard'); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  tab = tab || 'forum';
+  const u = d.user;
+  v.innerHTML = appHead(`Tutor ${esc(u.bidang)} ${esc(u.jenjang)}`, esc(u.nama), '') + `
+  <div class="wrap app-body">
+    ${kpi([[`<span style="color:${d.ringkas.menunggu ? C.merah : C.hijau}">${d.ringkas.menunggu}</span>`, 'Pertanyaan menunggu'], [fmtN(d.ringkas.soal), 'Soal di bidang ini'], [fmtN(d.ringkas.latihan), 'Jawaban siswa'], [d.ringkas.stats.akurasi + '%', 'Akurasi siswa']], 'k4')}
+    <div class="tabs" role="tablist">${[['forum', 'Forum tanya'], ['macet', 'Soal paling macet'], ['topik', 'Topik & video'], ['klinik', 'Zoom klinik']].map(([k, l]) => `<button class="tab" role="tab" aria-selected="${k === tab}" data-t="${k}">${l}</button>`).join('')}</div>
+    <div id="tutorBody"></div>
+  </div>${footer()}`;
+  $$('[data-t]').forEach(b => b.onclick = () => { $$('[data-t]').forEach(x => x.setAttribute('aria-selected', x === b)); isi(b.dataset.t); });
+  const isi = t => {
+    bersihChart();
+    const box = $('#tutorBody');
+    if (t === 'forum') {
+      box.innerHTML = `<div class="panel"><ul class="list">${d.forum.map(f => `<li><div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><b>${esc(f.siswa)} · ${esc(f.topik)}</b>${chipStatus(f.status)}</div>
+        <div class="small muted" style="margin:4px 0">${esc(f.soal)}</div><div>${esc(f.pertanyaan)}</div>
+        ${f.status === 'Terjawab' ? `<div class="small" style="margin-top:8px;background:var(--mint);padding:10px;border-radius:8px">${esc(f.jawaban)}</div>` :
+        `<form class="fJawabForum" data-id="${esc(f.id)}" style="margin-top:10px"><textarea class="input" name="jawaban" rows="2" required placeholder="Tulis jawaban yang menuntun, bukan sekadar kunci"></textarea><button class="btn btn-hijau btn-kecil" type="submit" style="margin-top:8px">Kirim jawaban</button></form>`}</li>`).join('') || '<li class="kosong">Belum ada pertanyaan.</li>'}</ul></div>`;
+      $$('.fJawabForum').forEach(f => f.onsubmit = e => { e.preventDefault(); kirimForm(f, async x => { await api('jawabForum', { id: f.dataset.id, jawaban: x.jawaban }); toast('Jawaban terkirim.'); dashTutor('forum'); }); });
+    } else if (t === 'macet') {
+      box.innerHTML = `<div class="panel"><h3>Kandidat agenda Zoom klinik</h3><p class="sub">Soal diurutkan menurut persentase siswa yang membuka pembahasan. Di atas 40% otomatis layak dibahas.</p>
+        <div class="tbl-wrap"><table class="tbl"><thead><tr><th>Soal</th><th>Topik</th><th class="num">Siswa</th><th class="num">Akurasi</th><th style="min-width:180px">Membuka pembahasan</th></tr></thead><tbody>${d.macet.map(m => `<tr><td>${esc(m.pertanyaan)} <span class="chip abu">${esc(m.kesulitan)}</span></td><td class="small">${esc(m.topik)}</td><td class="num">${m.siswa}</td><td class="num">${m.akurasi}%</td>
+          <td><div style="display:flex;gap:8px;align-items:center"><div class="bar ${m.rasioPembahasan > 40 ? 'emas' : ''}" style="flex:1;margin:0"><i style="width:${m.rasioPembahasan}%"></i></div><b>${m.rasioPembahasan}%</b></div></td></tr>`).join('') || '<tr><td colspan="5" class="kosong">Belum cukup data.</td></tr>'}</tbody></table></div></div>`;
+    } else if (t === 'topik') {
+      box.innerHTML = `<div class="panel"><div class="chart short" style="margin-bottom:16px"><canvas id="chTT"></canvas></div><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Topik</th><th class="num">Jawaban</th><th class="num">Akurasi</th><th style="min-width:280px">URL video YouTube</th></tr></thead><tbody>${d.topik.map(tp => `<tr><td><b>${esc(tp.judul)}</b></td><td class="num">${fmtN(tp.latihan)}</td><td class="num">${tp.akurasi}%</td>
+        <td><form class="fVideo" data-id="${esc(tp.id)}" style="display:flex;gap:6px"><input class="input" name="video_url" value="${esc(tp.video_url)}" placeholder="https://youtu.be/…" style="padding:7px 10px"><button class="btn btn-tipis btn-kecil" type="submit">Simpan</button></form></td></tr>`).join('')}</tbody></table></div></div>`;
+      $$('.fVideo').forEach(f => f.onsubmit = e => { e.preventDefault(); kirimForm(f, async x => { await api('ubahTopik', { id: f.dataset.id, video_url: x.video_url }); toast('Video disimpan.'); }); });
+      chart('chTT', { type: 'bar', data: { labels: d.topik.map(t => t.judul), datasets: [{ label: 'Akurasi (%)', data: d.topik.map(t => t.akurasi), backgroundColor: C.daun, borderRadius: 4 }] }, options: { plugins: { legend: { display: false } }, scales: { x: gridX, y: { ...gridY, min: 0, max: 100 } } } });
+    } else {
+      box.innerHTML = `<div class="two"><div class="panel"><h3>Jadwal mendatang</h3>${klinikHtml(d.klinik)}</div>
+        <form class="panel" id="fKlinik"><h3>Tambah Zoom klinik</h3><p class="sub">Untuk ${esc(u.bidang)} ${esc(u.jenjang)}</p><div class="alert-slot"></div>
+        <div class="field"><label for="kj">Judul</label><input class="input" id="kj" name="judul" required placeholder="Pembahasan soal macet: …"></div>
+        <div class="grid2"><div class="field"><label for="kt2">Tanggal</label><input class="input" id="kt2" name="tanggal" type="date" required></div><div class="field"><label for="kw">Waktu</label><input class="input" id="kw" name="waktu" required placeholder="19.30–20.30"></div></div>
+        <div class="field"><label for="kl">Tautan Zoom</label><input class="input" id="kl" name="link_zoom" type="url" placeholder="https://zoom.us/j/…"></div>
+        <button class="btn btn-hijau" type="submit">Simpan jadwal</button></form></div>`;
+      $('#fKlinik').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async x => { await api('tambahKlinik', x); toast('Jadwal Zoom klinik disimpan.'); dashTutor('klinik'); }); };
+    }
+  };
+  isi(tab);
+}
+
+/* ---------- Admin & koordinator ---------- */
+async function dashAdmin(tab) {
+  const v = $('#view'); v.innerHTML = loading();
+  let d; try { d = await api('adminDashboard'); } catch (e) { v.innerHTML = errBox(e.message); return; }
+  tab = tab || (d.kpi.menungguVerifikasi ? 'bayar' : 'statistik');
+  const k = d.kpi;
+  v.innerHTML = appHead(d.bisaUbah ? 'Dasbor admin' : 'Dasbor koordinator', `${esc(d.user.nama)}${d.bisaUbah ? '' : ' · mode lihat saja'}`, '') + `
+  <div class="wrap app-body">
+    ${kpi([[fmtN(k.madrasahAktif), 'Madrasah aktif'], [`<span style="color:${k.menungguVerifikasi ? C.emas : C.hijau}">${k.menungguVerifikasi}</span>`, 'Menunggu verifikasi'], [fmtN(k.menungguBayar), 'Menunggu bayar'], [fmtRp(k.pendapatan), 'Iuran terverifikasi'], [fmtN(k.siswa), 'Siswa'], [fmtN(k.tokenAktif), 'Token aktif']], 'k6')}
+    <div class="tabs" role="tablist">${[['bayar', 'Pembayaran'], ['token', 'Token akses'], ['statistik', 'Statistik']].map(([x, l]) => `<button class="tab" role="tab" aria-selected="${x === tab}" data-t="${x}">${l}${x === 'bayar' && k.menungguVerifikasi ? ` (${k.menungguVerifikasi})` : ''}</button>`).join('')}</div>
+    <div id="adminBody"></div>
+  </div>${footer()}`;
+  $$('[data-t]').forEach(b => b.onclick = () => { $$('[data-t]').forEach(x => x.setAttribute('aria-selected', x === b)); isi(b.dataset.t); });
+  const isi = t => {
+    bersihChart();
+    const box = $('#adminBody');
+    if (t === 'bayar') {
+      box.innerHTML = `<div class="panel"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Madrasah</th><th>PC</th><th class="num">Siswa</th><th class="num">Nominal</th><th>Status</th><th>Bukti</th>${d.bisaUbah ? '<th>Tindakan</th>' : ''}</tr></thead><tbody>
+        ${d.pembayaran.map(p => `<tr><td><b>${esc(p.madrasah)}</b><div class="small muted">${esc(p.madrasah_id)} · ${esc(p.jenjang)} · ${esc(p.email)}</div></td><td class="small">${esc(p.pc)}</td><td class="num">${p.jumlah_siswa}</td><td class="num">${fmtRp(p.nominal)}</td>
+          <td>${chipStatus(p.status)}${p.catatan ? `<div class="small muted">${esc(p.catatan)}</div>` : ''}</td>
+          <td>${p.bukti_url && /^https?:\/\//.test(p.bukti_url) ? `<a class="small" href="${esc(p.bukti_url)}" target="_blank" rel="noopener">Lihat bukti</a>` : '<span class="small muted">-</span>'}</td>
+          ${d.bisaUbah ? `<td style="white-space:nowrap">${p.status === 'Menunggu verifikasi' || p.status === 'Menunggu bayar' ? `<button class="btn btn-hijau btn-kecil" data-setuju="${esc(p.id)}">Setujui</button> <button class="btn btn-merah btn-kecil" data-tolak="${esc(p.id)}">Tolak</button>` : ''}</td>` : ''}</tr>`).join('')}
+      </tbody></table></div></div>`;
+      $$('[data-setuju]').forEach(b => b.onclick = () => {
+        const p = d.pembayaran.find(x => x.id === b.dataset.setuju);
+        modal(`<h3>Setujui pembayaran</h3><p class="muted">${esc(p.madrasah)} · ${fmtRp(p.nominal)}</p><form id="fSetuju" style="margin-top:14px"><div class="alert-slot"></div>
+          <div class="grid2"><div class="field"><label for="kq">Kuota siswa</label><input class="input" id="kq" name="kuota" type="number" min="1" value="${p.jumlah_siswa}" required></div>
+          <div class="field"><label for="kb">Berlaku sampai</label><input class="input" id="kb" name="berlaku_sampai" type="date" value="${esc(String(d.default_berlaku).slice(0, 10))}" required></div></div>
+          <div style="display:flex;gap:8px"><button class="btn btn-hijau" type="submit">Setujui dan rilis token</button><button class="btn btn-tipis" type="button" onclick="tutupModal()">Batal</button></div></form>`);
+        $('#fSetuju').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async x => {
+          const r = await api('verifikasiPembayaran', { id: p.id, keputusan: 'setujui', ...x });
+          modal(`<h3>Token dirilis</h3><p>${esc(p.madrasah)}</p><div class="token-besar">${esc(r.token)}</div><p class="small muted">${r.email_terkirim ? 'Token juga sudah dikirim ke ' + esc(p.email) + '.' : 'Email gagal terkirim. Kirim token ini secara manual.'}</p><div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-hijau" onclick="salin('${esc(r.token)}')">Salin token</button><button class="btn btn-tipis" onclick="tutupModal();dashAdmin('token')">Selesai</button></div>`);
+        }); };
+      });
+      $$('[data-tolak]').forEach(b => b.onclick = () => {
+        modal(`<h3>Tolak pembayaran</h3><form id="fTolak"><div class="alert-slot"></div><div class="field"><label for="ct">Alasan (dibaca madrasah)</label><input class="input" id="ct" name="catatan" required value="Bukti pembayaran tidak sesuai tagihan."></div>
+          <div style="display:flex;gap:8px"><button class="btn btn-merah" type="submit">Tolak pembayaran</button><button class="btn btn-tipis" type="button" onclick="tutupModal()">Batal</button></div></form>`);
+        $('#fTolak').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async x => { await api('verifikasiPembayaran', { id: b.dataset.tolak, keputusan: 'tolak', catatan: x.catatan }); tutupModal(); toast('Pembayaran ditolak.'); dashAdmin('bayar'); }); };
+      });
+    } else if (t === 'token') {
+      box.innerHTML = `<div class="panel"><div class="tbl-wrap"><table class="tbl"><thead><tr><th>Token</th><th>Madrasah</th><th style="min-width:150px">Kuota terpakai</th><th>Berlaku sampai</th><th>Status</th>${d.bisaUbah ? '<th>Tindakan</th>' : ''}</tr></thead><tbody>
+        ${d.token.map(x => { const pk = Math.round(x.terpakai / x.kuota * 100); return `<tr><td><button class="btn btn-tipis btn-kecil" data-salin="${esc(x.token)}" style="font-family:var(--display);letter-spacing:.03em">${esc(x.token)}</button>${x.diaktivasi ? '' : '<div class="small muted">belum diaktivasi</div>'}</td>
+          <td><b>${esc(x.madrasah)}</b><div class="small muted">${esc(x.jenjang)} · ${esc(x.pc)}</div></td>
+          <td><div class="small">${x.terpakai}/${x.kuota}</div><div class="bar ${pk >= 90 ? 'emas' : ''}"><i style="width:${pk}%"></i></div></td><td class="small">${fmtTgl(x.berlaku_sampai)}</td><td>${chipStatus(x.status)}</td>
+          ${d.bisaUbah ? `<td style="white-space:nowrap">${x.status === 'Aktif' ? `<button class="btn btn-tipis btn-kecil" data-ubah="${esc(x.token)}">Ubah</button> <button class="btn btn-merah btn-kecil" data-cabut="${esc(x.token)}">Cabut</button>` : x.status === 'Dicabut' ? `<button class="btn btn-tipis btn-kecil" data-ulang="${esc(x.token)}">Terbitkan ulang</button>` : ''}</td>` : ''}</tr>`; }).join('')}
+      </tbody></table></div></div>`;
+      $$('[data-salin]').forEach(b => b.onclick = () => salin(b.dataset.salin));
+      $$('[data-cabut]').forEach(b => b.onclick = () => modal(`<h3>Cabut token?</h3><p>Siswa dan guru pembina madrasah ini tidak bisa masuk sampai token diterbitkan ulang.</p><div style="display:flex;gap:8px;margin-top:16px"><button class="btn btn-merah" id="yaCabut">Cabut token</button><button class="btn btn-tipis" onclick="tutupModal()">Batal</button></div>`) || ($('#yaCabut').onclick = async () => { try { await api('aturToken', { token: b.dataset.cabut, aksi: 'cabut' }); tutupModal(); toast('Token dicabut.'); dashAdmin('token'); } catch (e) { toast(e.message, true); } }));
+      $$('[data-ulang]').forEach(b => b.onclick = async () => { try { const r = await api('aturToken', { token: b.dataset.ulang, aksi: 'terbitkan_ulang' }); modal(`<h3>Token baru</h3><div class="token-besar">${esc(r.token)}</div><p class="small muted">Token lama tidak berlaku lagi. Kirim token baru ke madrasah.</p><div style="display:flex;gap:8px;margin-top:12px"><button class="btn btn-hijau" onclick="salin('${esc(r.token)}')">Salin token</button><button class="btn btn-tipis" onclick="tutupModal();dashAdmin('token')">Selesai</button></div>`); } catch (e) { toast(e.message, true); } });
+      $$('[data-ubah]').forEach(b => b.onclick = () => {
+        const x = d.token.find(y => y.token === b.dataset.ubah);
+        modal(`<h3>Ubah token</h3><p class="muted">${esc(x.madrasah)}</p><form id="fUbahTok" style="margin-top:14px"><div class="alert-slot"></div><div class="grid2"><div class="field"><label for="uk">Kuota siswa</label><input class="input" id="uk" name="kuota" type="number" min="${x.terpakai}" value="${x.kuota}"></div><div class="field"><label for="ub">Berlaku sampai</label><input class="input" id="ub" name="berlaku_sampai" type="date" value="${esc(x.berlaku_sampai)}"></div></div>
+          <div style="display:flex;gap:8px"><button class="btn btn-hijau" type="submit">Simpan perubahan</button><button class="btn btn-tipis" type="button" onclick="tutupModal()">Batal</button></div></form>`);
+        $('#fUbahTok').onsubmit = e => { e.preventDefault(); kirimForm(e.target, async y => { await api('aturToken', { token: x.token, aksi: 'ubah', ...y }); tutupModal(); toast('Token diperbarui.'); dashAdmin('token'); }); };
+      });
+    } else {
+      box.innerHTML = `<div class="chart-grid">
+        <div class="panel c-8"><h3>Aktivitas latihan</h3><p class="sub">Jawaban dan siswa aktif per pekan</p><div class="chart"><canvas id="chAW"></canvas></div></div>
+        <div class="panel c-4"><h3>Status madrasah</h3><p class="sub">Semua pendaftar</p><div class="chart"><canvas id="chAS"></canvas></div></div>
+        <div class="panel c-6"><h3>Siswa per PC</h3><div class="chart tall"><canvas id="chAP"></canvas></div></div>
+        <div class="panel c-6"><h3>Akurasi per bidang</h3><div class="chart tall"><canvas id="chAB"></canvas></div></div></div>`;
+      chart('chAW', { data: { labels: d.weekly.map(w => w.label), datasets: [{ type: 'bar', label: 'Jawaban', data: d.weekly.map(w => w.latihan), backgroundColor: C.mint, borderRadius: 6, yAxisID: 'y' }, { type: 'line', label: 'Siswa aktif', data: d.weekly.map(w => w.siswaAktif), borderColor: C.hijau, backgroundColor: C.hijau, tension: .3, yAxisID: 'y1' }] }, options: { interaction: { mode: 'index', intersect: false }, plugins: { legend: { position: 'bottom' } }, scales: { x: gridX, y: gridY, y1: { position: 'right', grid: { display: false }, border: { display: false } } } } });
+      const sm = d.statusMadrasah; const warna = { 'Aktif': C.hijau, 'Token dirilis': C.langit, 'Menunggu verifikasi': C.emas, 'Menunggu bayar': C.abu, 'Dicabut': C.merah, 'Ditolak': C.merah };
+      chart('chAS', { type: 'doughnut', data: { labels: Object.keys(sm), datasets: [{ data: Object.values(sm), backgroundColor: Object.keys(sm).map(s => warna[s] || C.abu), borderColor: '#fff', borderWidth: 3 }] }, options: { cutout: '60%', plugins: { legend: { position: 'bottom' } } } });
+      chart('chAP', { type: 'bar', data: { labels: d.pc.map(p => p.pc), datasets: [{ label: 'Siswa', data: d.pc.map(p => p.siswa), backgroundColor: C.daun, borderRadius: 4, barThickness: 14 }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: gridY, y: gridX } } });
+      const wj = { MI: C.emas, MTs: C.daun, MA: C.hijau };
+      chart('chAB', { type: 'bar', data: { labels: d.bidang.map(b => b.jenjang + ' ' + b.bidang), datasets: [{ label: 'Akurasi (%)', data: d.bidang.map(b => b.akurasi), backgroundColor: d.bidang.map(b => wj[b.jenjang]), borderRadius: 4, barThickness: 14 }] }, options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { ...gridY, min: 0, max: 100 }, y: gridX } } });
+    }
+  };
+  isi(tab);
+}
+
+/* ===================== MULAI ===================== */
+renderNav();
+router();
+</script>
+</body>
+</html>
